@@ -1,0 +1,67 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 222 47% 6%;
+    --foreground: 210 40% 96%;
+    --card: 222 40% 9%;
+    --card-foreground: 210 40% 96%;
+    --popover: 222 40% 10%;
+    --popover-foreground: 210 40% 96%;
+    --primary: 199 89% 56%;
+    --primary-foreground: 222 47% 8%;
+    --secondary: 217 33% 16%;
+    --secondary-foreground: 210 40% 96%;
+    --muted: 217 33% 14%;
+    --muted-foreground: 215 20% 65%;
+    --accent: 217 33% 18%;
+    --accent-foreground: 210 40% 98%;
+    --destructive: 0 72% 55%;
+    --destructive-foreground: 210 40% 98%;
+    --border: 217 30% 18%;
+    --input: 217 30% 20%;
+    --ring: 199 89% 56%;
+    --radius: 0.6rem;
+    --sev-low: 152 60% 45%;
+    --sev-medium: 43 96% 56%;
+    --sev-high: 25 95% 58%;
+    --sev-critical: 0 84% 62%;
+  }
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-feature-settings: "cv11", "ss01";
+  }
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+  ::-webkit-scrollbar-thumb {
+    @apply rounded bg-secondary;
+  }
+}
+
+@layer components {
+  .mono {
+    @apply font-mono text-[12px];
+  }
+  .prose-chat p {
+    @apply mb-2 last:mb-0;
+  }
+  .prose-chat ul {
+    @apply mb-2 list-disc pl-5;
+  }
+  .prose-chat ol {
+    @apply mb-2 list-decimal pl-5;
+  }
+  .prose-chat strong {
+    @apply font-semibold text-foreground;
+  }
+  .prose-chat code {
+    @apply rounded bg-muted px-1 font-mono text-xs;
+  }
+}

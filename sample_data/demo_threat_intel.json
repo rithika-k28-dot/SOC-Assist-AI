@@ -1,0 +1,101 @@
+{
+ "ip:203.0.113.45": {
+  "AbuseIPDB": {
+   "verdict": "malicious",
+   "score": 100,
+   "summary": "Abuse confidence 100%, 1,204 reports (SSH brute-force). Simulated for demo; not a real lookup.",
+   "data": {
+    "abuseConfidenceScore": 100,
+    "totalReports": 1204,
+    "usageType": "Data Center/Web Hosting/Transit"
+   }
+  },
+  "VirusTotal": {
+   "verdict": "malicious",
+   "score": 9,
+   "summary": "9/94 engines flag as malicious. Simulated for demo; not a real lookup.",
+   "data": {
+    "last_analysis_stats": {
+     "malicious": 9,
+     "suspicious": 2,
+     "harmless": 60,
+     "undetected": 23
+    }
+   }
+  },
+  "Shodan": {
+   "verdict": "unknown",
+   "summary": "Open ports [22, 80]; hosting provider. Simulated for demo; not a real lookup.",
+   "data": {
+    "ports": [
+     22,
+     80
+    ]
+   }
+  },
+  "AlienVault OTX": {
+   "verdict": "suspicious",
+   "score": 6,
+   "summary": "Referenced in 6 pulses (SSH scanners). Simulated for demo; not a real lookup.",
+   "data": {
+    "pulse_count": 6
+   }
+  }
+ },
+ "ip:198.51.100.77": {
+  "AbuseIPDB": {
+   "verdict": "malicious",
+   "score": 87,
+   "summary": "Abuse confidence 87%, 312 reports (brute-force, password spraying). Simulated for demo; not a real lookup.",
+   "data": {
+    "abuseConfidenceScore": 87,
+    "totalReports": 312
+   }
+  },
+  "VirusTotal": {
+   "verdict": "suspicious",
+   "score": 2,
+   "summary": "2/94 engines flag as malicious. Simulated for demo; not a real lookup.",
+   "data": {
+    "last_analysis_stats": {
+     "malicious": 2,
+     "suspicious": 1,
+     "harmless": 64,
+     "undetected": 27
+    }
+   }
+  },
+  "AlienVault OTX": {
+   "verdict": "suspicious",
+   "score": 3,
+   "summary": "Referenced in 3 pulses. Simulated for demo; not a real lookup.",
+   "data": {
+    "pulse_count": 3
+   }
+  }
+ },
+ "ip:192.0.2.150": {
+  "AbuseIPDB": {
+   "verdict": "suspicious",
+   "score": 41,
+   "summary": "Abuse confidence 41%, 27 reports. Simulated for demo; not a real lookup.",
+   "data": {
+    "abuseConfidenceScore": 41,
+    "totalReports": 27
+   }
+  },
+  "VirusTotal": {
+   "verdict": "benign",
+   "score": 0,
+   "summary": "0/94 engines flag as malicious. Simulated for demo; not a real lookup.",
+   "data": {
+    "last_analysis_stats": {
+     "malicious": 0,
+     "suspicious": 0,
+     "harmless": 70,
+     "undetected": 24
+    }
+   }
+  }
+ }
+}

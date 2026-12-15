@@ -1,0 +1,99 @@
+name: socassist
+
+# Sized for a laptop (tested on 24 GB RAM / RTX 3050 6 GB). Ollama runs natively on the host so it
+# can use the GPU; these containers together are capped at roughly 2.8 GB of RAM.
+
+services:
+  postgres:
+    image: postgres:16-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-socassist}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-socassist}
+      POSTGRES_DB: ${POSTGRES_DB:-socassist}
+    command: ["postgres", "-c", "shared_buffers=128MB", "-c", "max_connections=50"]
+    ports:
+      - "127.0.0.1:5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    mem_limit: 512m
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-socassist}"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+  redis:
+    image: redis:7-alpine
+    restart: unless-stopped
+    command: ["redis-server", "--maxmemory", "96mb", "--maxmemory-policy", "allkeys-lru", "--save", "", "--appendonly", "no"]
+    ports:
+      - "127.0.0.1:6379:6379"
+    mem_limit: 128m
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+
+  backend:
+    build: ./backend
+    profiles: ["app"]
+    restart: unless-stopped
+    env_file: .env
+    environment:
+      DATABASE_URL: postgresql+psycopg://${POSTGRES_USER:-socassist}:${POSTGRES_PASSWORD:-socassist}@postgres:5432/${POSTGRES_DB:-socassist}
+      REDIS_URL: redis://redis:6379/0
+      OLLAMA_BASE_URL: ${OLLAMA_BASE_URL_DOCKER:-http://host.docker.internal:11434}
+      DATA_DIR: /data
+      SAMPLE_DATA_DIR: /sample_data
+      KNOWLEDGE_BASE_DIR: /knowledge_base
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    volumes:
+      - appdata:/data
+      - ./sample_data:/sample_data:ro
+      - ./knowledge_base:/knowledge_base:ro
+    ports:
+      - "127.0.0.1:8000:8000"
+      # Syslog has no authentication. Change the bind address only on a trusted network.
+      - "127.0.0.1:5514:5514/udp"
+      - "127.0.0.1:5514:5514/tcp"
+    mem_limit: 2g
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+
+  frontend:
+    build: ./frontend
+    profiles: ["app"]
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:8080:80"
+    mem_limit: 64m
+    depends_on:
+      - backend
+
+  # A real OpenSSH server whose real auth logs feed SOCAssist. Start with: SOCAssist.ps1 lab
+  ssh-target:
+    build: ./lab/ssh-target
+    profiles: ["lab"]
+    restart: unless-stopped
+    hostname: lab-ssh-01
+    environment:
+      LAB_DEPLOY_PASSWORD: ${LAB_DEPLOY_PASSWORD:?Run SOCAssist.ps1 lab to create it}
+      SYSLOG_TARGET: backend
+      WAZUH_SYSLOG_TARGET: ${WAZUH_SYSLOG_TARGET:-}
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    ports:
+      - "127.0.0.1:2222:22"
+    mem_limit: 128m
+    depends_on:
+      - backend
+
+volumes:
+  pgdata:
+  appdata:

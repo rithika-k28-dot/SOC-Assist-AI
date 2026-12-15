@@ -1,0 +1,11 @@
+Jan 16 09:00:07 db-prod-02 sshd[4100]: Failed password for postgres from 203.0.113.99 port 40000 ssh2
+Jan 16 09:00:14 db-prod-02 sshd[4101]: Failed password for postgres from 203.0.113.99 port 40001 ssh2
+Jan 16 09:00:21 db-prod-02 sshd[4102]: Failed password for postgres from 203.0.113.99 port 40002 ssh2
+Jan 16 09:00:28 db-prod-02 sshd[4103]: Failed password for postgres from 203.0.113.99 port 40003 ssh2
+Jan 16 09:00:35 db-prod-02 sshd[4104]: Failed password for postgres from 203.0.113.99 port 40004 ssh2
+Jan 16 09:00:42 db-prod-02 sshd[4105]: Failed password for postgres from 203.0.113.99 port 40005 ssh2
+Jan 16 09:00:49 db-prod-02 sshd[4106]: Failed password for postgres from 203.0.113.99 port 40006 ssh2
+Jan 16 09:00:56 db-prod-02 sshd[4107]: Failed password for postgres from 203.0.113.99 port 40007 ssh2
+Jan 16 09:01:03 db-prod-02 sshd[4108]: Failed password for postgres from 203.0.113.99 port 40008 ssh2
+Jan 16 09:01:08 db-prod-02 sshd[4120]: Invalid user oracle from 203.0.113.99 port 40111
+Jan 16 09:01:38 db-prod-02 sshd[4130]: Accepted publickey for dbadmin from 10.10.5.12 port 51022 ssh2

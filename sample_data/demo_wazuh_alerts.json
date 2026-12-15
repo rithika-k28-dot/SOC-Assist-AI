@@ -1,0 +1,4274 @@
+[
+ {
+  "timestamp": "2026-01-15T08:05:00.000+0000",
+  "rule": {
+   "level": 5,
+   "description": "sshd: authentication failed.",
+   "id": "5716",
+   "firedtimes": 1,
+   "mail": false,
+   "groups": [
+    "syslog",
+    "sshd",
+    "authentication_failed"
+   ],
+   "mitre": {
+    "id": [
+     "T1110.001",
+     "T1021.004"
+    ]
+   }
+  },
+  "agent": {
+   "id": "001",
+   "name": "web-prod-01",
+   "ip": "10.10.1.21"
+  },
+  "manager": {
+   "name": "wazuh-manager"
+  },
+  "id": "1768464300.100001",
+  "full_log": "Jan 15 08:05:00 web-prod-01 sshd[47522]: Failed password for alice from 10.10.5.23 port 64948 ssh2",
+  "predecoder": {
+   "program_name": "sshd",
+   "timestamp": "Jan 15 08:05:00",
+   "hostname": "web-prod-01"
+  },
+  "decoder": {
+   "parent": "sshd",
+   "name": "sshd"
+  },
+  "data": {
+   "srcip": "10.10.5.23",
+   "srcport": "64948",
+   "dstuser": "alice"
+  },
+  "location": "/var/log/auth.log"
+ },
+ {
+  "timestamp": "2026-01-15T08:05:14.000+0000",
+  "rule": {
+   "level": 5,
+   "description": "sshd: authentication failed.",
+   "id": "5716",
+   "firedtimes": 1,
+   "mail": false,
+   "groups": [
+    "syslog",
+    "sshd",
+    "authentication_failed"
+   ],
+   "mitre": {
+    "id": [
+     "T1110.001",
+     "T1021.004"
+    ]
+   }
+  },
+  "agent": {
+   "id": "001",
+   "name": "web-prod-01",
+   "ip": "10.10.1.21"
+  },
+  "manager": {
+   "name": "wazuh-manager"
+  },
+  "id": "1768464314.100002",
+  "full_log": "Jan 15 08:05:14 web-prod-01 sshd[38419]: Failed password for alice from 10.10.5.23 port 53976 ssh2",
+  "predecoder": {
+   "program_name": "sshd",
+   "timestamp": "Jan 15 08:05:14",
+   "hostname": "web-prod-01"
+  },
+  "decoder": {
+   "parent": "sshd",
+   "name": "sshd"
+  },
+  "data": {
+   "srcip": "10.10.5.23",
+   "srcport": "53976",
+   "dstuser": "alice"
+  },
+  "location": "/var/log/auth.log"
+ },
+ {
+  "timestamp": "2026-01-15T08:05:31.000+0000",
+  "rule": {
+   "level": 3,
+   "description": "sshd: authentication success.",
+   "id": "5715",
+   "firedtimes": 1,
+   "mail": false,
+   "groups": [
+    "syslog",
+    "sshd",
+    "authentication_success"
+   ],
+   "mitre": {
+    "id": [
+     "T1078",
+     "T1021"
+    ]
+   }
+  },
+  "agent": {
+   "id": "001",
+   "name": "web-prod-01",
+   "ip": "10.10.1.21"
+  },
+  "manager": {
+   "name": "wazuh-manager"
+  },
+  "id": "1768464331.100003",
+  "full_log": "Jan 15 08:05:31 web-prod-01 sshd[51803]: Accepted password for alice from 10.10.5.23 port 40858 ssh2",
+  "predecoder": {
+   "program_name": "sshd",
+   "timestamp": "Jan 15 08:05:31",
+   "hostname": "web-prod-01"
+  },
+  "decoder": {
+   "parent": "sshd",
+   "name": "sshd"
+  },
+  "data": {
+   "srcip": "10.10.5.23",
+   "srcport": "40858",
+   "dstuser": "alice"
+  },
+  "location": "/var/log/auth.log"
+ },
+ {
+  "timestamp": "2026-01-15T08:48:00.000+0000",
+  "rule": {
+   "level": 5,
+   "description": "sshd: authentication failed.",
+   "id": "5716",
+   "firedtimes": 1,
+   "mail": false,
+   "groups": [
+    "syslog",
+    "sshd",
+    "authentication_failed"
+   ],
+   "mitre": {
+    "id": [
+     "T1110.001",
+     "T1021.004"
+    ]
+   }
+  },
+  "agent": {
+   "id": "003",
+   "name": "bastion-01",
+   "ip": "10.10.0.5"
+  },
+  "manager": {
+   "name": "wazuh-manager"
+  },
+  "id": "1768466880.100004",
+  "full_log": "Jan 15 08:48:00 bastion-01 sshd[26146]: Failed password for bob from 10.10.5.40 port 51809 ssh2",
+  "predecoder": {
+   "program_name": "sshd",
+   "timestamp": "Jan 15 08:48:00",
+   "hostname": "bastion-01"
+  },
+  "decoder": {
+   "parent": "sshd",
+   "name": "sshd"
+  },
+  "data": {
+   "srcip": "10.10.5.40",
+   "srcport": "51809",
+   "dstuser": "bob"
+  },
+  "location": "/var/log/auth.log"
+ },
+ {
+  "timestamp": "2026-01-15T08:48:20.000+0000",
+  "rule": {
+   "level": 3,
+   "description": "sshd: authentication success.",
+   "id": "5715",
+   "firedtimes": 1,
+   "mail": false,
+   "groups": [
+    "syslog",
+    "sshd",
+    "authentication_success"
+   ],
+   "mitre": {
+    "id": [
+     "T1078",
+     "T1021"
+    ]
+   }
+  },
+  "agent": {
+   "id": "003",
+   "name": "bastion-01",
+   "ip": "10.10.0.5"
+  },
+  "manager": {
+   "name": "wazuh-manager"
+  },
+  "id": "1768466900.100005",
+  "full_log": "Jan 15 08:48:20 bastion-01 sshd[61406]: Accepted publickey for bob from 10.10.5.40 port 53582 ssh2",
+  "predecoder": {
+   "program_name": "sshd",
+   "timestamp": "Jan 15 08:48:20",
+   "hostname": "bastion-01"
+  },
+  "decoder": {
+   "parent": "sshd",
+   "name": "sshd"
+  },
+  "data": {
+   "srcip": "10.10.5.40",
+   "srcport": "53582",
+   "dstuser": "bob"
+  },
+  "location": "/var/log/auth.log"
+ },
+ {
+  "timestamp": "2026-01-15T09:10:00.000+0000",
+  "rule": {
+   "level": 5,
+   "description": "Logon failure - Unknown user or bad password.",
+   "id": "60122",
+   "groups": [
+    "windows",
+    "windows_security",
+    "win_authentication_failed"
+   ],
+   "mitre": {
+    "id": [
+     "T1078"
+    ]
+   }
+  },
+  "agent": {
+   "id": "004",
+   "name": "win-dc-01",
+   "ip": "10.10.3.10"
+  },
+  "manager": {
+   "name": "wazuh-manager"
+  },
+  "id": "1768468200.100006",
+  "full_log": "",
+  "decoder": {
+   "name": "windows_eventchannel"
+  },
+  "data": {
+   "win": {
+    "system": {
+     "eventID": "4625",
+     "providerName": "Microsoft-Windows-Security-Auditing",
+     "computer": "win-dc-01.corp.example"
+    },
+    "eventdata": {
+     "targetUserName": "jsmith",
+     "ipAddress": "10.10.5.88",
+     "logonType": "3",
+     "workstationName": "WS-0142",
+     "status": "0xc000006d"
+    }
+   }
+  },
+  "location": "EventChannel"
+ },
+ {
+  "timestamp": "2026-01-15T09:10:20.000+0000",
+  "rule": {
+   "level": 5,
+   "description": "Logon failure - Unknown user or bad password.",
+   "id": "60122",
+   "groups": [
+    "windows",
+    "windows_security",
+    "win_authentication_failed"
+   ],
+   "mitre": {
+    "id": [
+     "T1078"
+    ]
+   }
+  },
+  "agent": {
+   "id": "004",
+   "name": "win-dc-01",
+   "ip": "10.10.3.10"
+  },
+  "manager": {
+   "name": "wazuh-manager"
+  },
+  "id": "1768468220.100007",
+  "full_log": "",
+  "decoder": {
+   "name": "windows_eventchannel"
+  },
+  "data": {
+   "win": {
+    "system": {
+     "eventID": "4625",
+     "providerName": "Microsoft-Windows-Security-Auditing",
+     "computer": "win-dc-01.corp.example"
+    },
+    "eventdata": {
+     "targetUserName": "jsmith",
+     "ipAddress": "10.10.5.88",
+     "logonType": "3",
+     "workstationName": "WS-0142",
+     "status": "0xc000006d"
+    }
+   }
+  },
+  "location": "EventChannel"
+ },
+ {
+  "timestamp": "2026-01-15T09:10:40.000+0000",
+  "rule": {
+   "level": 5,
+   "description": "Logon failure - Unknown user or bad password.",
+   "id": "60122",
+   "groups": [
+    "windows",
+    "windows_security",
+    "win_authentication_failed"
+   ],
+   "mitre": {
+    "id": [
+     "T1078"
+    ]
+   }
+  },
+  "agent": {
+   "id": "004",
+   "name": "win-dc-01",
+   "ip": "10.10.3.10"
+  },
+  "manager": {
+   "name": "wazuh-manager"
+  },
+  "id": "1768468240.100008",
+  "full_log": "",
+  "decoder": {
+   "name": "windows_eventchannel"
+  },
+  "data": {
+   "win": {
+    "system": {
+     "eventID": "4625",
+     "providerName": "Microsoft-Windows-Security-Auditing",
+     "computer": "win-dc-01.corp.example"
+    },
+    "eventdata": {
+     "targetUserName": "jsmith",
+     "ipAddress": "10.10.5.88",
+     "logonType": "3",
+     "workstationName": "WS-0142",
+     "status": "0xc000006d"
+    }
+   }
+  },
+  "location": "EventChannel"
+ },
+ {
+  "timestamp": "2026-01-15T09:11:30.000+0000",
+  "rule": {
+   "level": 3,
+   "description": "Windows Logon Success.",
+   "id": "60106",
+   "groups": [
+    "windows",
+    "windows_security",
+    "authentication_success"
+   ],
+   "mitre": {
+    "id": [
+     "T1078"
+    ]
+   }
+  },
+  "agent": {
+   "id": "004",
+   "name": "win-dc-01",
+   "ip": "10.10.3.10"
+  },
+  "manager": {
+   "name": "wazuh-manager"
+  },
+  "id": "1768468290.100009",
+  "full_log": "",
+  "decoder": {
+   "name": "windows_eventchannel"
+  },
+  "data": {
+   "win": {
+    "system": {
+     "eventID": "4624",
+     "providerName": "Microsoft-Windows-Security-Auditing",
+     "computer": "win-dc-01.corp.example"
+    },
+    "eventdata": {
+     "targetUserName": "jsmith",
+     "ipAddress": "10.10.5.88",
+     "logonType": "3",
+     "workstationName": "WS-0142",
+     "status": "0x0"
+    }
+   }
+  },
+  "location": "EventChannel"
+ },
+ {
+  "timestamp": "2026-01-15T10:00:10.000+0000",
+  "rule": {
+   "level": 5,
+   "description": "sshd: authentication failed.",
+   "id": "5716",
+   "firedtimes": 1,
+   "mail": false,
+   "groups": [
+    "syslog",
+    "sshd",
+    "authentication_failed"
+   ],
+   "mitre": {
+    "id": [
+     "T1110.001",
+     "T1021.004"
+    ]
+   }
+  },
+  "agent": {
+   "id": "003",
+   "name": "bastion-01",
+   "ip": "10.10.0.5"
+  },
+  "manager": {
+   "name": "wazuh-manager"
+  },
+  "id": "1768471210.100010",
+  "full_log": "Jan 15 10:00:10 bastion-01 sshd[46686]: Failed password for root from 203.0.113.45 port 55660 ssh2",
+  "predecoder": {
+   "program_name": "sshd",
+   "timestamp": "Jan 15 10:00:10",
+   "hostname": "bastion-01"
+  },
+  "decoder": {
+   "parent": "sshd",
+   "name": "sshd"
+  },
+  "data": {
+   "srcip": "203.0.113.45",
+   "srcport": "55660",
+   "dstuser": "root"
+  },
+  "location": "/var/log/auth.log"
+ },
+ {
+  "timestamp": "2026-01-15T10:00:19.000+0000",
+  "rule": {
+   "level": 5,
+   "description": "sshd: authentication failed.",
+   "id": "5716",
+   "firedtimes": 1,
+   "mail": false,
+   "groups": [
+    "syslog",
+    "sshd",
+    "authentication_failed"
+   ],
+   "mitre": {
+    "id": [
+     "T1110.001",
+     "T1021.004"
+    ]
+   }
+  },
+  "agent": {
+   "id": "003",
+   "name": "bastion-01",
+   "ip": "10.10.0.5"
+  },
+  "manager": {
+   "name": "wazuh-manager"
+  },
+  "id": "1768471219.100011",
+  "full_log": "Jan 15 10:00:19 bastion-01 sshd[8162]: Failed password for root from 203.0.113.45 port 53912 ssh2",
+  "predecoder": {
+   "program_name": "sshd",
+   "timestamp": "Jan 15 10:00:19",
+   "hostname": "bastion-01"
+  },
+  "decoder": {
+   "parent": "sshd",
+   "name": "sshd"
+  },
+  "data": {
+   "srcip": "203.0.113.45",
+   "srcport": "53912",
+   "dstuser": "root"
+  },
+  "location": "/var/log/auth.log"
+ },
+ {
+  "timestamp": "2026-01-15T10:00:31.000+0000",
+  "rule": {
+   "level": 5,
+   "description": "sshd: authentication failed.",
+   "id": "5716",
+   "firedtimes": 1,
+   "mail": false,
+   "groups": [
+    "syslog",
+    "sshd",
+    "authentication_failed"
+   ],
+   "mitre": {
+    "id": [
+     "T1110.001",
+     "T1021.004"
+    ]
+   }
+  },
+  "agent": {
+   "id": "003",
+   "name": "bastion-01",
+   "ip": "10.10.0.5"
+  },
+  "manager": {
+   "name": "wazuh-manager"
+  },
+  "id": "1768471231.100012",
+  "full_log": "Jan 15 10:00:31 bastion-01 sshd[59990]: Failed password for root from 203.0.113.45 port 56131 ssh2",
+  "predecoder": {
+   "program_name": "sshd",
+   "timestamp": "Jan 15 10:00:31",
+   "hostname": "bastion-01"
+  },
+  "decoder": {
+   "parent": "sshd",
+   "name": "sshd"
+  },
+  "data": {
+   "srcip": "203.0.113.45",
+   "srcport": "56131",
+   "dstuser": "root"
+  },
+  "location": "/var/log/auth.log"
+ },
+ {
+  "timestamp": "2026-01-15T10:00:38.000+0000",
+  "rule": {
+   "level": 5,
+   "description": "sshd: authentication failed.",
+   "id": "5716",
+   "firedtimes": 1,
+   "mail": false,
+   "groups": [
+    "syslog",
+    "sshd",
+    "authentication_failed"
+   ],
+   "mitre": {
+    "id": [
+     "T1110.001",
+     "T1021.004"
+    ]
+   }
+  },
+  "agent": {
+   "id": "003",
+   "name": "bastion-01",
+   "ip": "10.10.0.5"
+  },
+  "manager": {
+   "name": "wazuh-manager"
+  },
+  "id": "1768471238.100013",
+  "full_log": "Jan 15 10:00:38 bastion-01 sshd[46823]: Failed password for root from 203.0.113.45 port 63121 ssh2",
+  "predecoder": {
+   "program_name": "sshd",
+   "timestamp": "Jan 15 10:00:38",
+   "hostname": "bastion-01"
+  },
+  "decoder": {
+   "parent": "sshd",
+   "name": "sshd"
+  },
+  "data": {
+   "srcip": "203.0.113.45",
+   "srcport": "63121",
+   "dstuser": "root"
+  },
+  "location": "/var/log/auth.log"
+ },
+ {
+  "timestamp": "2026-01-15T10:00:49.000+0000",
+  "rule": {
+   "level": 5,
+   "description": "sshd: authentication failed.",
+   "id": "5716",
+   "firedtimes": 1,
+   "mail": false,
+   "groups": [
+    "syslog",
+    "sshd",
+    "authentication_failed"
+   ],
+   "mitre": {
+    "id": [
+     "T1110.001",
+     "T1021.004"
+    ]
+   }
+  },
+  "agent": {
+   "id": "003",
+   "name": "bastion-01",
+   "ip": "10.10.0.5"
+  },
+  "manager": {
+   "name": "wazuh-manager"
+  },
+  "id": "1768471249.100014",
+  "full_log": "Jan 15 10:00:49 bastion-01 sshd[27435]: Failed password for root from 203.0.113.45 port 56449 ssh2",
+  "predecoder": {
+   "program_name": "sshd",
+   "timestamp": "Jan 15 10:00:49",
+   "hostname": "bastion-01"
+  },
+  "decoder": {
+   "parent": "sshd",
+   "name": "sshd"
+  },
+  "data": {
+   "srcip": "203.0.113.45",
+   "srcport": "56449",
+   "dstuser": "root"
+  },
+  "location": "/var/log/auth.log"
+ },
+ {
+  "timestamp": "2026-01-15T10:00:59.000+0000",
+  "rule": {
+   "level": 5,
+   "description": "sshd: authentication failed.",
+   "id": "5716",
+   "firedtimes": 1,
+   "mail": false,
+   "groups": [
+    "syslog",
+    "sshd",
+    "authentication_failed"
+   ],
+   "mitre": {
+    "id": [
+     "T1110.001",
+     "T1021.004"
+    ]
+   }
+  },
+  "agent": {
+   "id": "003",
+   "name": "bastion-01",
+   "ip": "10.10.0.5"
+  },
+  "manager": {
+   "name": "wazuh-manager"
+  },
+  "id": "1768471259.100015",
+  "full_log": "Jan 15 10:00:59 bastion-01 sshd[55559]: Failed password for root from 203.0.113.45 port 31168 ssh2",
+  "predecoder": {
+   "program_name": "sshd",
+   "timestamp": "Jan 15 10:00:59",
+   "hostname": "bastion-01"
+  },
+  "decoder": {
+   "parent": "sshd",
+   "name": "sshd"
+  },
+  "data": {
+   "srcip": "203.0.113.45",
+   "srcport": "31168",
+   "dstuser": "root"
+  },
+  "location": "/var/log/auth.log"
+ },
+ {
+  "timestamp": "2026-01-15T10:01:10.000+0000",
+  "rule": {
+   "level": 5,
+   "description": "sshd: authentication failed.",
+   "id": "5716",
+   "firedtimes": 1,
+   "mail": false,
+   "groups": [
+    "syslog",
+    "sshd",
+    "authentication_failed"
+   ],
+   "mitre": {
+    "id": [
+     "T1110.001",
+     "T1021.004"
+    ]
+   }
+  },
+  "agent": {
+   "id": "003",
+   "name": "bastion-01",
+   "ip": "10.10.0.5"
+  },
+  "manager": {
+   "name": "wazuh-manager"
+  },
+  "id": "1768471270.100016",
+  "full_log": "Jan 15 10:01:10 bastion-01 sshd[31207]: Failed password for root from 203.0.113.45 port 37768 ssh2",
+  "predecoder": {
+   "program_name": "sshd",
+   "timestamp": "Jan 15 10:01:10",
+   "hostname": "bastion-01"
+  },
+  "decoder": {
+   "parent": "sshd",
+   "name": "sshd"
+  },
+  "data": {
+   "srcip": "203.0.113.45",
+   "srcport": "37768",
+   "dstuser": "root"
+  },
+  "location": "/var/log/auth.log"
+ },
+ {
+  "timestamp": "2026-01-15T10:01:19.000+0000",
+  "rule": {
+   "level": 5,
+   "description": "sshd: authentication failed.",
+   "id": "5716",
+   "firedtimes": 1,
+   "mail": false,
+   "groups": [
+    "syslog",
+    "sshd",
+    "authentication_failed"
+   ],
+   "mitre": {
+    "id": [
+     "T1110.001",
+     "T1021.004"
+    ]
+   }
+  },
+  "agent": {
+   "id": "003",
+   "name": "bastion-01",
+   "ip": "10.10.0.5"
+  },
+  "manager": {
+   "name": "wazuh-manager"
+  },
+  "id": "1768471279.100017",
+  "full_log": "Jan 15 10:01:19 bastion-01 sshd[53148]: Failed password for root from 203.0.113.45 port 41220 ssh2",
+  "predecoder": {
+   "program_name": "sshd",
+   "timestamp": "Jan 15 10:01:19",
+   "hostname": "bastion-01"
+  },
+  "decoder": {
+   "parent": "sshd",
+   "name": "sshd"
+  },
+  "data": {
+   "srcip": "203.0.113.45",
+   "srcport": "41220",
+   "dstuser": "root"
+  },
+  "location": "/var/log/auth.log"
+ },
+ {
+  "timestamp": "2026-01-15T10:01:30.000+0000",
+  "rule": {
+   "level": 10,
+   "description": "sshd: Multiple authentication failures.",
+   "id": "5720",
+   "firedtimes": 1,
+   "mail": false,
+   "groups": [
+    "syslog",
+    "sshd",
+    "authentication_failures"
+   ],
+   "mitre": {
+    "id": [
+     "T1110"
+    ]
+   }
+  },
+  "agent": {
+   "id": "003",
+   "name": "bastion-01",
+   "ip": "10.10.0.5"
+  },
+  "manager": {
+   "name": "wazuh-manager"
+  },
+  "id": "1768471290.100018",
+  "full_log": "Jan 15 10:01:30 bastion-01 sshd[40545]: Failed password for root from 203.0.113.45 port 59960 ssh2",
+  "predecoder": {
+   "program_name": "sshd",
+   "timestamp": "Jan 15 10:01:30",
+   "hostname": "bastion-01"
+  },
+  "decoder": {
+   "parent": "sshd",
+   "name": "sshd"
+  },
+  "data": {
+   "srcip": "203.0.113.45",
+   "srcport": "59960",
+   "dstuser": "root"
+  },
+  "location": "/var/log/auth.log"
+ },
+ {
+  "timestamp": "2026-01-15T10:01:40.000+0000",
+  "rule": {
+   "level": 5,
+   "description": "sshd: authentication failed.",
+   "id": "5716",
+   "firedtimes": 1,
+   "mail": false,
+   "groups": [
+    "syslog",
+    "sshd",
+    "authentication_failed"
+   ],
+   "mitre": {
+    "id": [
+     "T1110.001",
+     "T1021.004"
+    ]
+   }
+  },
+  "agent": {
+   "id": "003",
+   "name": "bastion-01",
+   "ip": "10.10.0.5"
+  },
+  "manager": {
+   "name": "wazuh-manager"
+  },
+  "id": "1768471300.100019",
+  "full_log": "Jan 15 10:01:40 bastion-01 sshd[36897]: Failed password for root from 203.0.113.45 port 43171 ssh2",
+  "predecoder": {
+   "program_name": "sshd",
+   "timestamp": "Jan 15 10:01:40",
+   "hostname": "bastion-01"
+  },
+  "decoder": {
+   "parent": "sshd",
+   "name": "sshd"
+  },
+  "data": {
+   "srcip": "203.0.113.45",
+   "srcport": "43171",
+   "dstuser": "root"
+  },
+  "location": "/var/log/auth.log"
+ },
+ {
+  "timestamp": "2026-01-15T10:01:47.000+0000",
+  "rule": {
+   "level": 5,
+   "description": "sshd: authentication failed.",
+   "id": "5716",
+   "firedtimes": 1,
+   "mail": false,
+   "groups": [
+    "syslog",
+    "sshd",
+    "authentication_failed"
+   ],
+   "mitre": {
+    "id": [
+     "T1110.001",
+     "T1021.004"
+    ]
+   }
+  },
+  "agent": {
+   "id": "003",
+   "name": "bastion-01",
+   "ip": "10.10.0.5"
+  },
+  "manager": {
+   "name": "wazuh-manager"
+  },
+  "id": "1768471307.100020",
+  "full_log": "Jan 15 10:01:47 bastion-01 sshd[64536]: Failed password for root from 203.0.113.45 port 64435 ssh2",
+  "predecoder": {
+   "program_name": "sshd",
+   "timestamp": "Jan 15 10:01:47",
+   "hostname": "bastion-01"
+  },
+  "decoder": {
+   "parent": "sshd",
+   "name": "sshd"
+  },
+  "data": {
+   "srcip": "203.0.113.45",
+   "srcport": "64435",
+   "dstuser": "root"
+  },
+  "location": "/var/log/auth.log"
+ },
+ {
+  "timestamp": "2026-01-15T10:01:53.000+0000",
+  "rule": {
+   "level": 5,
+   "description": "sshd: authentication failed.",
+   "id": "5716",
+   "firedtimes": 1,
+   "mail": false,
+   "groups": [
+    "syslog",
+    "sshd",
+    "authentication_failed"
+   ],
+   "mitre": {
+    "id": [
+     "T1110.001",
+     "T1021.004"
+    ]
+   }
+  },
+  "agent": {
+   "id": "003",
+   "name": "bastion-01",
+   "ip": "10.10.0.5"
+  },
+  "manager": {
+   "name": "wazuh-manager"
+  },
+  "id": "1768471313.100021",
+  "full_log": "Jan 15 10:01:53 bastion-01 sshd[27703]: Failed password for root from 203.0.113.45 port 34734 ssh2",
+  "predecoder": {
+   "program_name": "sshd",
+   "timestamp": "Jan 15 10:01:53",
+   "hostname": "bastion-01"
+  },
+  "decoder": {
+   "parent": "sshd",
+   "name": "sshd"
+  },
+  "data": {
+   "srcip": "203.0.113.45",
+   "srcport": "34734",
+   "dstuser": "root"
+  },
+  "location": "/var/log/auth.log"
+ },
+ {
+  "timestamp": "2026-01-15T10:01:59.000+0000",
+  "rule": {
+   "level": 5,
+   "description": "sshd: authentication failed.",
+   "id": "5716",
+   "firedtimes": 1,
+   "mail": false,
+   "groups": [
+    "syslog",
+    "sshd",
+    "authentication_failed"
+   ],
+   "mitre": {
+    "id": [
+     "T1110.001",
+     "T1021.004"
+    ]
+   }
+  },
+  "agent": {
+   "id": "003",
+   "name": "bastion-01",
+   "ip": "10.10.0.5"
+  },
+  "manager": {
+   "name": "wazuh-manager"
+  },
+  "id": "1768471319.100022",
+  "full_log": "Jan 15 10:01:59 bastion-01 sshd[42615]: Failed password for root from 203.0.113.45 port 31123 ssh2",
+  "predecoder": {
+   "program_name": "sshd",
+   "timestamp": "Jan 15 10:01:59",
+   "hostname": "bastion-01"
+  },
+  "decoder": {
+   "parent": "sshd",
+   "name": "sshd"
+  },
+  "data": {
+   "srcip": "203.0.113.45",
+   "srcport": "31123",
+   "dstuser": "root"
+  },
+  "location": "/var/log/auth.log"
+ },
+ {
+  "timestamp": "2026-01-15T10:02:08.000+0000",
+  "rule": {
+   "level": 5,
+   "description": "sshd: authentication failed.",
+   "id": "5716",
+   "firedtimes": 1,
+   "mail": false,
+   "groups": [
+    "syslog",
+    "sshd",
+    "authentication_failed"
+   ],
+   "mitre": {
+    "id": [
+     "T1110.001",
+     "T1021.004"
+    ]
+   }
+  },
+  "agent": {
+   "id": "003",
+   "name": "bastion-01",
+   "ip": "10.10.0.5"
+  },
+  "manager": {
+   "name": "wazuh-manager"
+  },
+  "id": "1768471328.100023",
+  "full_log": "Jan 15 10:02:08 bastion-01 sshd[7854]: Failed password for root from 203.0.113.45 port 42912 ssh2",
+  "predecoder": {
+   "program_name": "sshd",
+   "timestamp": "Jan 15 10:02:08",
+   "hostname": "bastion-01"
+  },
+  "decoder": {
+   "parent": "sshd",
+   "name": "sshd"
+  },
+  "data": {
+   "srcip": "203.0.113.45",
+   "srcport": "42912",
+   "dstuser": "root"
+  },
+  "location": "/var/log/auth.log"
+ },
+ {
+  "timestamp": "2026-01-15T10:02:18.000+0000",
+  "rule": {
+   "level": 5,
+   "description": "sshd: authentication failed.",
+   "id": "5716",
+   "firedtimes": 1,
+   "mail": false,
+   "groups": [
+    "syslog",
+    "sshd",
+    "authentication_failed"
+   ],
+   "mitre": {
+    "id": [
+     "T1110.001",
+     "T1021.004"
+    ]
+   }
+  },
+  "agent": {
+   "id": "003",
+   "name": "bastion-01",
+   "ip": "10.10.0.5"
+  },
+  "manager": {
+   "name": "wazuh-manager"
+  },
+  "id": "1768471338.100024",
+  "full_log": "Jan 15 10:02:18 bastion-01 sshd[30643]: Failed password for root from 203.0.113.45 port 42882 ssh2",
+  "predecoder": {
+   "program_name": "sshd",
+   "timestamp": "Jan 15 10:02:18",
+   "hostname": "bastion-01"
+  },
+  "decoder": {
+   "parent": "sshd",
+   "name": "sshd"
+  },
+  "data": {
+   "srcip": "203.0.113.45",
+   "srcport": "42882",
+   "dstuser": "root"
+  },
+  "location": "/var/log/auth.log"
+ },
+ {
+  "timestamp": "2026-01-15T10:02:29.000+0000",
+  "rule": {
+   "level": 5,
+   "description": "sshd: authentication failed.",
+   "id": "5716",
+   "firedtimes": 1,
+   "mail": false,
+   "groups": [
+    "syslog",
+    "sshd",
+    "authentication_failed"
+   ],
+   "mitre": {
+    "id": [
+     "T1110.001",
+     "T1021.004"
+    ]
+   }
+  },
+  "agent": {
+   "id": "003",
+   "name": "bastion-01",
+   "ip": "10.10.0.5"
+  },
+  "manager": {
+   "name": "wazuh-manager"
+  },
+  "id": "1768471349.100025",
+  "full_log": "Jan 15 10:02:29 bastion-01 sshd[53127]: Failed password for root from 203.0.113.45 port 30816 ssh2",
+  "predecoder": {
+   "program_name": "sshd",
+   "timestamp": "Jan 15 10:02:29",
+   "hostname": "bastion-01"
+  },
+  "decoder": {
+   "parent": "sshd",
+   "name": "sshd"
+  },
+  "data": {
+   "srcip": "203.0.113.45",
+   "srcport": "30816",
+   "dstuser": "root"
+  },
+  "location": "/var/log/auth.log"
+ },
+ {
+  "timestamp": "2026-01-15T10:02:40.000+0000",
+  "rule": {
+   "level": 5,
+   "description": "sshd: authentication failed.",
+   "id": "5716",
+   "firedtimes": 1,
+   "mail": false,
+   "groups": [
+    "syslog",
+    "sshd",
+    "authentication_failed"
+   ],
+   "mitre": {
+    "id": [
+     "T1110.001",
+     "T1021.004"
+    ]
+   }
+  },
+  "agent": {
+   "id": "003",
+   "name": "bastion-01",
+   "ip": "10.10.0.5"
+  },
+  "manager": {
+   "name": "wazuh-manager"
+  },
+  "id": "1768471360.100026",
+  "full_log": "Jan 15 10:02:40 bastion-01 sshd[38493]: Failed password for root from 203.0.113.45 port 58322 ssh2",
+  "predecoder": {
+   "program_name": "sshd",
+   "timestamp": "Jan 15 10:02:40",
+   "hostname": "bastion-01"
+  },
+  "decoder": {
+   "parent": "sshd",
+   "name": "sshd"
+  },
+  "data": {
+   "srcip": "203.0.113.45",
+   "srcport": "58322",
+   "dstuser": "root"
+  },
+  "location": "/var/log/auth.log"
+ },
+ {
+  "timestamp": "2026-01-15T10:02:49.000+0000",
+  "rule": {
+   "level": 5,
+   "description": "sshd: authentication failed.",
+   "id": "5716",
+   "firedtimes": 1,
+   "mail": false,
+   "groups": [
+    "syslog",
+    "sshd",
+    "authentication_failed"
+   ],
+   "mitre": {
+    "id": [
+     "T1110.001",
+     "T1021.004"
+    ]
+   }
+  },
+  "agent": {
+   "id": "003",
+   "name": "bastion-01",
+   "ip": "10.10.0.5"
+  },
+  "manager": {
+   "name": "wazuh-manager"
+  },
+  "id": "1768471369.100027",
+  "full_log": "Jan 15 10:02:49 bastion-01 sshd[51855]: Failed password for root from 203.0.113.45 port 33003 ssh2",
+  "predecoder": {
+   "program_name": "sshd",
+   "timestamp": "Jan 15 10:02:49",
+   "hostname": "bastion-01"
+  },
+  "decoder": {
+   "parent": "sshd",
+   "name": "sshd"
+  },
+  "data": {
+   "srcip": "203.0.113.45",
+   "srcport": "33003",
+   "dstuser": "root"
+  },
+  "location": "/var/log/auth.log"
+ },
+ {
+  "timestamp": "2026-01-15T10:03:03.000+0000",
+  "rule": {
+   "level": 5,
+   "description": "sshd: authentication failed.",
+   "id": "5716",
+   "firedtimes": 1,
+   "mail": false,
+   "groups": [
+    "syslog",
+    "sshd",
+    "authentication_failed"
+   ],
+   "mitre": {
+    "id": [
+     "T1110.001",
+     "T1021.004"
+    ]
+   }
+  },
+  "agent": {
+   "id": "003",
+   "name": "bastion-01",
+   "ip": "10.10.0.5"
+  },
+  "manager": {
+   "name": "wazuh-manager"
+  },
+  "id": "1768471383.100028",
+  "full_log": "Jan 15 10:03:03 bastion-01 sshd[56602]: Failed password for root from 203.0.113.45 port 50139 ssh2",
+  "predecoder": {
+   "program_name": "sshd",
+   "timestamp": "Jan 15 10:03:03",
+   "hostname": "bastion-01"
+  },
+  "decoder": {
+   "parent": "sshd",
+   "name": "sshd"
+  },
+  "data": {
+   "srcip": "203.0.113.45",
+   "srcport": "50139",
+   "dstuser": "root"
+  },
+  "location": "/var/log/auth.log"
+ },
+ {
+  "timestamp": "2026-01-15T10:03:12.000+0000",
+  "rule": {
+   "level": 5,
+   "description": "sshd: authentication failed.",
+   "id": "5716",
+   "firedtimes": 1,
+   "mail": false,
+   "groups": [
+    "syslog",
+    "sshd",
+    "authentication_failed"
+   ],
+   "mitre": {
+    "id": [
+     "T1110.001",
+     "T1021.004"
+    ]
+   }
+  },
+  "agent": {
+   "id": "003",
+   "name": "bastion-01",
+   "ip": "10.10.0.5"
+  },
+  "manager": {
+   "name": "wazuh-manager"
+  },
+  "id": "1768471392.100029",
+  "full_log": "Jan 15 10:03:12 bastion-01 sshd[35673]: Failed password for root from 203.0.113.45 port 41848 ssh2",
+  "predecoder": {
+   "program_name": "sshd",
+   "timestamp": "Jan 15 10:03:12",
+   "hostname": "bastion-01"
+  },
+  "decoder": {
+   "parent": "sshd",
+   "name": "sshd"
+  },
+  "data": {
+   "srcip": "203.0.113.45",
+   "srcport": "41848",
+   "dstuser": "root"
+  },
+  "location": "/var/log/auth.log"
+ },
+ {
+  "timestamp": "2026-01-15T10:03:26.000+0000",
+  "rule": {
+   "level": 10,
+   "description": "sshd: Multiple authentication failures.",
+   "id": "5720",
+   "firedtimes": 1,
+   "mail": false,
+   "groups": [
+    "syslog",
+    "sshd",
+    "authentication_failures"
+   ],
+   "mitre": {
+    "id": [
+     "T1110"
+    ]
+   }
+  },
+  "agent": {
+   "id": "003",
+   "name": "bastion-01",
+   "ip": "10.10.0.5"
+  },
+  "manager": {
+   "name": "wazuh-manager"
+  },
+  "id": "1768471406.100030",
+  "full_log": "Jan 15 10:03:26 bastion-01 sshd[13123]: Failed password for root from 203.0.113.45 port 64632 ssh2",
+  "predecoder": {
+   "program_name": "sshd",
+   "timestamp": "Jan 15 10:03:26",
+   "hostname": "bastion-01"
+  },
+  "decoder": {
+   "parent": "sshd",
+   "name": "sshd"
+  },
+  "data": {
+   "srcip": "203.0.113.45",
+   "srcport": "64632",
+   "dstuser": "root"
+  },
+  "location": "/var/log/auth.log"
+ },
+ {
+  "timestamp": "2026-01-15T10:03:32.000+0000",
+  "rule": {
+   "level": 5,
+   "description": "sshd: authentication failed.",
+   "id": "5716",
+   "firedtimes": 1,
+   "mail": false,
+   "groups": [
+    "syslog",
+    "sshd",
+    "authentication_failed"
+   ],
+   "mitre": {
+    "id": [
+     "T1110.001",
+     "T1021.004"
+    ]
+   }
+  },
+  "agent": {
+   "id": "003",
+   "name": "bastion-01",
+   "ip": "10.10.0.5"
+  },
+  "manager": {
+   "name": "wazuh-manager"
+  },
+  "id": "1768471412.100031",
+  "full_log": "Jan 15 10:03:32 bastion-01 sshd[47113]: Failed password for root from 203.0.113.45 port 62418 ssh2",
+  "predecoder": {
+   "program_name": "sshd",
+   "timestamp": "Jan 15 10:03:32",
+   "hostname": "bastion-01"
+  },
+  "decoder": {
+   "parent": "sshd",
+   "name": "sshd"
+  },
+  "data": {
+   "srcip": "203.0.113.45",
+   "srcport": "62418",
+   "dstuser": "root"
+  },
+  "location": "/var/log/auth.log"
+ },
+ {
+  "timestamp": "2026-01-15T10:03:45.000+0000",
+  "rule": {
+   "level": 5,
+   "description": "sshd: authentication failed.",
+   "id": "5716",
+   "firedtimes": 1,
+   "mail": false,
+   "groups": [
+    "syslog",
+    "sshd",
+    "authentication_failed"
+   ],
+   "mitre": {
+    "id": [
+     "T1110.001",
+     "T1021.004"
+    ]
+   }
+  },
+  "agent": {
+   "id": "003",
+   "name": "bastion-01",
+   "ip": "10.10.0.5"
+  },
+  "manager": {
+   "name": "wazuh-manager"
+  },
+  "id": "1768471425.100032",
+  "full_log": "Jan 15 10:03:45 bastion-01 sshd[53755]: Failed password for root from 203.0.113.45 port 31609 ssh2",
+  "predecoder": {
+   "program_name": "sshd",
+   "timestamp": "Jan 15 10:03:45",
+   "hostname": "bastion-01"
+  },
+  "decoder": {
+   "parent": "sshd",
+   "name": "sshd"
+  },
+  "data": {
+   "srcip": "203.0.113.45",
+   "srcport": "31609",
+   "dstuser": "root"
+  },
+  "location": "/var/log/auth.log"
+ },
+ {
+  "timestamp": "2026-01-15T10:03:59.000+0000",
+  "rule": {
+   "level": 5,
+   "description": "sshd: authentication failed.",
+   "id": "5716",
+   "firedtimes": 1,
+   "mail": false,
+   "groups": [
+    "syslog",
+    "sshd",
+    "authentication_failed"
+   ],
+   "mitre": {
+    "id": [
+     "T1110.001",
+     "T1021.004"
+    ]
+   }
+  },
+  "agent": {
+   "id": "003",
+   "name": "bastion-01",
+   "ip": "10.10.0.5"
+  },
+  "manager": {
+   "name": "wazuh-manager"
+  },
+  "id": "1768471439.100033",
+  "full_log": "Jan 15 10:03:59 bastion-01 sshd[36541]: Failed password for root from 203.0.113.45 port 61954 ssh2",
+  "predecoder": {
+   "program_name": "sshd",
+   "timestamp": "Jan 15 10:03:59",
+   "hostname": "bastion-01"
+  },
+  "decoder": {
+   "parent": "sshd",
+   "name": "sshd"
+  },
+  "data": {
+   "srcip": "203.0.113.45",
+   "srcport": "61954",
+   "dstuser": "root"
+  },
+  "location": "/var/log/auth.log"
+ },
+ {
+  "timestamp": "2026-01-15T10:04:10.000+0000",
+  "rule": {
+   "level": 5,
+   "description": "sshd: authentication failed.",
+   "id": "5716",
+   "firedtimes": 1,
+   "mail": false,
+   "groups": [
+    "syslog",
+    "sshd",
+    "authentication_failed"
+   ],
+   "mitre": {
+    "id": [
+     "T1110.001",
+     "T1021.004"
+    ]
+   }
+  },
+  "agent": {
+   "id": "003",
+   "name": "bastion-01",
+   "ip": "10.10.0.5"
+  },
+  "manager": {
+   "name": "wazuh-manager"
+  },
+  "id": "1768471450.100034",
+  "full_log": "Jan 15 10:04:10 bastion-01 sshd[18155]: Failed password for root from 203.0.113.45 port 46861 ssh2",
+  "predecoder": {
+   "program_name": "sshd",
+   "timestamp": "Jan 15 10:04:10",
+   "hostname": "bastion-01"
+  },
+  "decoder": {
+   "parent": "sshd",
+   "name": "sshd"
+  },
+  "data": {
+   "srcip": "203.0.113.45",
+   "srcport": "46861",
+   "dstuser": "root"
+  },
+  "location": "/var/log/auth.log"
+ },
+ {
+  "timestamp": "2026-01-15T10:04:17.000+0000",
+  "rule": {
+   "level": 5,
+   "description": "sshd: authentication failed.",
+   "id": "5716",
+   "firedtimes": 1,
+   "mail": false,
+   "groups": [
+    "syslog",
+    "sshd",
+    "authentication_failed"
+   ],
+   "mitre": {
+    "id": [
+     "T1110.001",
+     "T1021.004"
+    ]
+   }
+  },
+  "agent": {
+   "id": "003",
+   "name": "bastion-01",
+   "ip": "10.10.0.5"
+  },
+  "manager": {
+   "name": "wazuh-manager"
+  },
+  "id": "1768471457.100035",
+  "full_log": "Jan 15 10:04:17 bastion-01 sshd[63117]: Failed password for root from 203.0.113.45 port 38551 ssh2",
+  "predecoder": {
+   "program_name": "sshd",
+   "timestamp": "Jan 15 10:04:17",
+   "hostname": "bastion-01"
+  },
+  "decoder": {
+   "parent": "sshd",
+   "name": "sshd"
+  },
+  "data": {
+   "srcip": "203.0.113.45",
+   "srcport": "38551",
+   "dstuser": "root"
+  },
+  "location": "/var/log/auth.log"
+ },
+ {
+  "timestamp": "2026-01-15T10:04:23.000+0000",
+  "rule": {
+   "level": 5,
+   "description": "sshd: authentication failed.",
+   "id": "5716",
+   "firedtimes": 1,
+   "mail": false,
+   "groups": [
+    "syslog",
+    "sshd",
+    "authentication_failed"
+   ],
+   "mitre": {
+    "id": [
+     "T1110.001",
+     "T1021.004"
+    ]
+   }
+  },
+  "agent": {
+   "id": "003",
+   "name": "bastion-01",
+   "ip": "10.10.0.5"
+  },
+  "manager": {
+   "name": "wazuh-manager"
+  },
+  "id": "1768471463.100036",
+  "full_log": "Jan 15 10:04:23 bastion-01 sshd[21712]: Failed password for root from 203.0.113.45 port 41148 ssh2",
+  "predecoder": {
+   "program_name": "sshd",
+   "timestamp": "Jan 15 10:04:23",
+   "hostname": "bastion-01"
+  },
+  "decoder": {
+   "parent": "sshd",
+   "name": "sshd"
+  },
+  "data": {
+   "srcip": "203.0.113.45",
+   "srcport": "41148",
+   "dstuser": "root"
+  },
+  "location": "/var/log/auth.log"
+ },
+ {
+  "timestamp": "2026-01-15T10:04:30.000+0000",
+  "rule": {
+   "level": 5,
+   "description": "sshd: authentication failed.",
+   "id": "5716",
+   "firedtimes": 1,
+   "mail": false,
+   "groups": [
+    "syslog",
+    "sshd",
+    "authentication_failed"
+   ],
+   "mitre": {
+    "id": [
+     "T1110.001",
+     "T1021.004"
+    ]
+   }
+  },
+  "agent": {
+   "id": "003",
+   "name": "bastion-01",
+   "ip": "10.10.0.5"
+  },
+  "manager": {
+   "name": "wazuh-manager"
+  },
+  "id": "1768471470.100037",
+  "full_log": "Jan 15 10:04:30 bastion-01 sshd[29800]: Failed password for root from 203.0.113.45 port 42574 ssh2",
+  "predecoder": {
+   "program_name": "sshd",
+   "timestamp": "Jan 15 10:04:30",
+   "hostname": "bastion-01"
+  },
+  "decoder": {
+   "parent": "sshd",
+   "name": "sshd"
+  },
+  "data": {
+   "srcip": "203.0.113.45",
+   "srcport": "42574",
+   "dstuser": "root"
+  },
+  "location": "/var/log/auth.log"
+ },
+ {
+  "timestamp": "2026-01-15T10:04:44.000+0000",
+  "rule": {
+   "level": 5,
+   "description": "sshd: authentication failed.",
+   "id": "5716",
+   "firedtimes": 1,
+   "mail": false,
+   "groups": [
+    "syslog",
+    "sshd",
+    "authentication_failed"
+   ],
+   "mitre": {
+    "id": [
+     "T1110.001",
+     "T1021.004"
+    ]
+   }
+  },
+  "agent": {
+   "id": "003",
+   "name": "bastion-01",
+   "ip": "10.10.0.5"
+  },
+  "manager": {
+   "name": "wazuh-manager"
+  },
+  "id": "1768471484.100038",
+  "full_log": "Jan 15 10:04:44 bastion-01 sshd[58513]: Failed password for root from 203.0.113.45 port 46583 ssh2",
+  "predecoder": {
+   "program_name": "sshd",
+   "timestamp": "Jan 15 10:04:44",
+   "hostname": "bastion-01"
+  },
+  "decoder": {
+   "parent": "sshd",
+   "name": "sshd"
+  },
+  "data": {
+   "srcip": "203.0.113.45",
+   "srcport": "46583",
+   "dstuser": "root"
+  },
+  "location": "/var/log/auth.log"
+ },
+ {
+  "timestamp": "2026-01-15T10:04:50.000+0000",
+  "rule": {
+   "level": 5,
+   "description": "sshd: authentication failed.",
+   "id": "5716",
+   "firedtimes": 1,
+   "mail": false,
+   "groups": [
+    "syslog",
+    "sshd",
+    "authentication_failed"
+   ],
+   "mitre": {
+    "id": [
+     "T1110.001",
+     "T1021.004"
+    ]
+   }
+  },
+  "agent": {
+   "id": "003",
+   "name": "bastion-01",
+   "ip": "10.10.0.5"
+  },
+  "manager": {
+   "name": "wazuh-manager"
+  },
+  "id": "1768471490.100039",
+  "full_log": "Jan 15 10:04:50 bastion-01 sshd[28987]: Failed password for root from 203.0.113.45 port 39827 ssh2",
+  "predecoder": {
+   "program_name": "sshd",
+   "timestamp": "Jan 15 10:04:50",
+   "hostname": "bastion-01"
+  },
+  "decoder": {
+   "parent": "sshd",
+   "name": "sshd"
+  },
+  "data": {
+   "srcip": "203.0.113.45",
+   "srcport": "39827",
+   "dstuser": "root"
+  },
+  "location": "/var/log/auth.log"
+ },
+ {
+  "timestamp": "2026-01-15T10:05:01.000+0000",
+  "rule": {
+   "level": 5,
+   "description": "sshd: authentication failed.",
+   "id": "5716",
+   "firedtimes": 1,
+   "mail": false,
+   "groups": [
+    "syslog",
+    "sshd",
+    "authentication_failed"
+   ],
+   "mitre": {
+    "id": [
+     "T1110.001",
+     "T1021.004"
+    ]
+   }
+  },
+  "agent": {
+   "id": "003",
+   "name": "bastion-01",
+   "ip": "10.10.0.5"
+  },
+  "manager": {
+   "name": "wazuh-manager"
+  },
+  "id": "1768471501.100040",
+  "full_log": "Jan 15 10:05:01 bastion-01 sshd[29176]: Failed password for root from 203.0.113.45 port 32808 ssh2",
+  "predecoder": {
+   "program_name": "sshd",
+   "timestamp": "Jan 15 10:05:01",
+   "hostname": "bastion-01"
+  },
+  "decoder": {
+   "parent": "sshd",
+   "name": "sshd"
+  },
+  "data": {
+   "srcip": "203.0.113.45",
+   "srcport": "32808",
+   "dstuser": "root"
+  },
+  "location": "/var/log/auth.log"
+ },
+ {
+  "timestamp": "2026-01-15T10:05:11.000+0000",
+  "rule": {
+   "level": 5,
+   "description": "sshd: authentication failed.",
+   "id": "5716",
+   "firedtimes": 1,
+   "mail": false,
+   "groups": [
+    "syslog",
+    "sshd",
+    "authentication_failed"
+   ],
+   "mitre": {
+    "id": [
+     "T1110.001",
+     "T1021.004"
+    ]
+   }
+  },
+  "agent": {
+   "id": "003",
+   "name": "bastion-01",
+   "ip": "10.10.0.5"
+  },
+  "manager": {
+   "name": "wazuh-manager"
+  },
+  "id": "1768471511.100041",
+  "full_log": "Jan 15 10:05:11 bastion-01 sshd[4667]: Failed password for root from 203.0.113.45 port 40195 ssh2",
+  "predecoder": {
+   "program_name": "sshd",
+   "timestamp": "Jan 15 10:05:11",
+   "hostname": "bastion-01"
+  },
+  "decoder": {
+   "parent": "sshd",
+   "name": "sshd"
+  },
+  "data": {
+   "srcip": "203.0.113.45",
+   "srcport": "40195",
+   "dstuser": "root"
+  },
+  "location": "/var/log/auth.log"
+ },
+ {
+  "timestamp": "2026-01-15T10:05:24.000+0000",
+  "rule": {
+   "level": 5,
+   "description": "sshd: authentication failed.",
+   "id": "5716",
+   "firedtimes": 1,
+   "mail": false,
+   "groups": [
+    "syslog",
+    "sshd",
+    "authentication_failed"
+   ],
+   "mitre": {
+    "id": [
+     "T1110.001",
+     "T1021.004"
+    ]
+   }
+  },
+  "agent": {
+   "id": "003",
+   "name": "bastion-01",
+   "ip": "10.10.0.5"
+  },
+  "manager": {
+   "name": "wazuh-manager"
+  },
+  "id": "1768471524.100042",
+  "full_log": "Jan 15 10:05:24 bastion-01 sshd[25932]: Failed password for root from 203.0.113.45 port 52760 ssh2",
+  "predecoder": {
+   "program_name": "sshd",
+   "timestamp": "Jan 15 10:05:24",
+   "hostname": "bastion-01"
+  },
+  "decoder": {
+   "parent": "sshd",
+   "name": "sshd"
+  },
+  "data": {
+   "srcip": "203.0.113.45",
+   "srcport": "52760",
+   "dstuser": "root"
+  },
+  "location": "/var/log/auth.log"
+ },
+ {
+  "timestamp": "2026-01-15T10:05:31.000+0000",
+  "rule": {
+   "level": 10,
+   "description": "sshd: Multiple authentication failures.",
+   "id": "5720",
+   "firedtimes": 1,
+   "mail": false,
+   "groups": [
+    "syslog",
+    "sshd",
+    "authentication_failures"
+   ],
+   "mitre": {
+    "id": [
+     "T1110"
+    ]
+   }
+  },
+  "agent": {
+   "id": "003",
+   "name": "bastion-01",
+   "ip": "10.10.0.5"
+  },
+  "manager": {
+   "name": "wazuh-manager"
+  },
+  "id": "1768471531.100043",
+  "full_log": "Jan 15 10:05:31 bastion-01 sshd[24096]: Failed password for root from 203.0.113.45 port 43658 ssh2",
+  "predecoder": {
+   "program_name": "sshd",
+   "timestamp": "Jan 15 10:05:31",
+   "hostname": "bastion-01"
+  },
+  "decoder": {
+   "parent": "sshd",
+   "name": "sshd"
+  },
+  "data": {
+   "srcip": "203.0.113.45",
+   "srcport": "43658",
+   "dstuser": "root"
+  },
+  "location": "/var/log/auth.log"
+ },
+ {
+  "timestamp": "2026-01-15T10:05:41.000+0000",
+  "rule": {
+   "level": 5,
+   "description": "sshd: authentication failed.",
+   "id": "5716",
+   "firedtimes": 1,
+   "mail": false,
+   "groups": [
+    "syslog",
+    "sshd",
+    "authentication_failed"
+   ],
+   "mitre": {
+    "id": [
+     "T1110.001",
+     "T1021.004"
+    ]
+   }
+  },
+  "agent": {
+   "id": "003",
+   "name": "bastion-01",
+   "ip": "10.10.0.5"
+  },
+  "manager": {
+   "name": "wazuh-manager"
+  },
+  "id": "1768471541.100044",
+  "full_log": "Jan 15 10:05:41 bastion-01 sshd[13551]: Failed password for root from 203.0.113.45 port 44008 ssh2",
+  "predecoder": {
+   "program_name": "sshd",
+   "timestamp": "Jan 15 10:05:41",
+   "hostname": "bastion-01"
+  },
+  "decoder": {
+   "parent": "sshd",
+   "name": "sshd"
+  },
+  "data": {
+   "srcip": "203.0.113.45",
+   "srcport": "44008",
+   "dstuser": "root"
+  },
+  "location": "/var/log/auth.log"
+ },
+ {
+  "timestamp": "2026-01-15T10:05:49.000+0000",
+  "rule": {
+   "level": 5,
+   "description": "sshd: authentication failed.",
+   "id": "5716",
+   "firedtimes": 1,
+   "mail": false,
+   "groups": [
+    "syslog",
+    "sshd",
+    "authentication_failed"
+   ],
+   "mitre": {
+    "id": [
+     "T1110.001",
+     "T1021.004"
+    ]
+   }
+  },
+  "agent": {
+   "id": "003",
+   "name": "bastion-01",
+   "ip": "10.10.0.5"
+  },
+  "manager": {
+   "name": "wazuh-manager"
+  },
+  "id": "1768471549.100045",
+  "full_log": "Jan 15 10:05:49 bastion-01 sshd[26681]: Failed password for root from 203.0.113.45 port 61723 ssh2",
+  "predecoder": {
+   "program_name": "sshd",
+   "timestamp": "Jan 15 10:05:49",
+   "hostname": "bastion-01"
+  },
+  "decoder": {
+   "parent": "sshd",
+   "name": "sshd"
+  },
+  "data": {
+   "srcip": "203.0.113.45",
+   "srcport": "61723",
+   "dstuser": "root"
+  },
+  "location": "/var/log/auth.log"
+ },
+ {
+  "timestamp": "2026-01-15T10:06:01.000+0000",
+  "rule": {
+   "level": 5,
+   "description": "sshd: authentication failed.",
+   "id": "5716",
+   "firedtimes": 1,
+   "mail": false,
+   "groups": [
+    "syslog",
+    "sshd",
+    "authentication_failed"
+   ],
+   "mitre": {
+    "id": [
+     "T1110.001",
+     "T1021.004"
+    ]
+   }
+  },
+  "agent": {
+   "id": "003",
+   "name": "bastion-01",
+   "ip": "10.10.0.5"
+  },
+  "manager": {
+   "name": "wazuh-manager"
+  },
+  "id": "1768471561.100046",
+  "full_log": "Jan 15 10:06:01 bastion-01 sshd[11467]: Failed password for root from 203.0.113.45 port 46572 ssh2",
+  "predecoder": {
+   "program_name": "sshd",
+   "timestamp": "Jan 15 10:06:01",
+   "hostname": "bastion-01"
+  },
+  "decoder": {
+   "parent": "sshd",
+   "name": "sshd"
+  },
+  "data": {
+   "srcip": "203.0.113.45",
+   "srcport": "46572",
+   "dstuser": "root"
+  },
+  "location": "/var/log/auth.log"
+ },
+ {
+  "timestamp": "2026-01-15T10:06:10.000+0000",
+  "rule": {
+   "level": 5,
+   "description": "sshd: authentication failed.",
+   "id": "5716",
+   "firedtimes": 1,
+   "mail": false,
+   "groups": [
+    "syslog",
+    "sshd",
+    "authentication_failed"
+   ],
+   "mitre": {
+    "id": [
+     "T1110.001",
+     "T1021.004"
+    ]
+   }
+  },
+  "agent": {
+   "id": "003",
+   "name": "bastion-01",
+   "ip": "10.10.0.5"
+  },
+  "manager": {
+   "name": "wazuh-manager"
+  },
+  "id": "1768471570.100047",
+  "full_log": "Jan 15 10:06:10 bastion-01 sshd[26752]: Failed password for root from 203.0.113.45 port 51872 ssh2",
+  "predecoder": {
+   "program_name": "sshd",
+   "timestamp": "Jan 15 10:06:10",
+   "hostname": "bastion-01"
+  },
+  "decoder": {
+   "parent": "sshd",
+   "name": "sshd"
+  },
+  "data": {
+   "srcip": "203.0.113.45",
+   "srcport": "51872",
+   "dstuser": "root"
+  },
+  "location": "/var/log/auth.log"
+ },
+ {
+  "timestamp": "2026-01-15T10:06:19.000+0000",
+  "rule": {
+   "level": 5,
+   "description": "sshd: authentication failed.",
+   "id": "5716",
+   "firedtimes": 1,
+   "mail": false,
+   "groups": [
+    "syslog",
+    "sshd",
+    "authentication_failed"
+   ],
+   "mitre": {
+    "id": [
+     "T1110.001",
+     "T1021.004"
+    ]
+   }
+  },
+  "agent": {
+   "id": "003",
+   "name": "bastion-01",
+   "ip": "10.10.0.5"
+  },
+  "manager": {
+   "name": "wazuh-manager"
+  },
+  "id": "1768471579.100048",
+  "full_log": "Jan 15 10:06:19 bastion-01 sshd[62234]: Failed password for root from 203.0.113.45 port 57363 ssh2",
+  "predecoder": {
+   "program_name": "sshd",
+   "timestamp": "Jan 15 10:06:19",
+   "hostname": "bastion-01"
+  },
+  "decoder": {
+   "parent": "sshd",
+   "name": "sshd"
+  },
+  "data": {
+   "srcip": "203.0.113.45",
+   "srcport": "57363",
+   "dstuser": "root"
+  },
+  "location": "/var/log/auth.log"
+ },
+ {
+  "timestamp": "2026-01-15T10:06:27.000+0000",
+  "rule": {
+   "level": 5,
+   "description": "sshd: authentication failed.",
+   "id": "5716",
+   "firedtimes": 1,
+   "mail": false,
+   "groups": [
+    "syslog",
+    "sshd",
+    "authentication_failed"
+   ],
+   "mitre": {
+    "id": [
+     "T1110.001",
+     "T1021.004"
+    ]
+   }
+  },
+  "agent": {
+   "id": "003",
+   "name": "bastion-01",
+   "ip": "10.10.0.5"
+  },
+  "manager": {
+   "name": "wazuh-manager"
+  },
+  "id": "1768471587.100049",
+  "full_log": "Jan 15 10:06:27 bastion-01 sshd[41761]: Failed password for root from 203.0.113.45 port 60750 ssh2",
+  "predecoder": {
+   "program_name": "sshd",
+   "timestamp": "Jan 15 10:06:27",
+   "hostname": "bastion-01"
+  },
+  "decoder": {
+   "parent": "sshd",
+   "name": "sshd"
+  },
+  "data": {
+   "srcip": "203.0.113.45",
+   "srcport": "60750",
+   "dstuser": "root"
+  },
+  "location": "/var/log/auth.log"
+ },
+ {
+  "timestamp": "2026-01-15T10:06:38.000+0000",
+  "rule": {
+   "level": 5,
+   "description": "sshd: authentication failed.",
+   "id": "5716",
+   "firedtimes": 1,
+   "mail": false,
+   "groups": [
+    "syslog",
+    "sshd",
+    "authentication_failed"
+   ],
+   "mitre": {
+    "id": [
+     "T1110.001",
+     "T1021.004"
+    ]
+   }
+  },
+  "agent": {
+   "id": "003",
+   "name": "bastion-01",
+   "ip": "10.10.0.5"
+  },
+  "manager": {
+   "name": "wazuh-manager"
+  },
+  "id": "1768471598.100050",
+  "full_log": "Jan 15 10:06:38 bastion-01 sshd[2981]: Failed password for root from 203.0.113.45 port 32580 ssh2",
+  "predecoder": {
+   "program_name": "sshd",
+   "timestamp": "Jan 15 10:06:38",
+   "hostname": "bastion-01"
+  },
+  "decoder": {
+   "parent": "sshd",
+   "name": "sshd"
+  },
+  "data": {
+   "srcip": "203.0.113.45",
+   "srcport": "32580",
+   "dstuser": "root"
+  },
+  "location": "/var/log/auth.log"
+ },
+ {
+  "timestamp": "2026-01-15T10:06:52.000+0000",
+  "rule": {
+   "level": 5,
+   "description": "sshd: authentication failed.",
+   "id": "5716",
+   "firedtimes": 1,
+   "mail": false,
+   "groups": [
+    "syslog",
+    "sshd",
+    "authentication_failed"
+   ],
+   "mitre": {
+    "id": [
+     "T1110.001",
+     "T1021.004"
+    ]
+   }
+  },
+  "agent": {
+   "id": "003",
+   "name": "bastion-01",
+   "ip": "10.10.0.5"
+  },
+  "manager": {
+   "name": "wazuh-manager"
+  },
+  "id": "1768471612.100051",
+  "full_log": "Jan 15 10:06:52 bastion-01 sshd[43028]: Failed password for root from 203.0.113.45 port 42590 ssh2",
+  "predecoder": {
+   "program_name": "sshd",
+   "timestamp": "Jan 15 10:06:52",
+   "hostname": "bastion-01"
+  },
+  "decoder": {
+   "parent": "sshd",
+   "name": "sshd"
+  },
+  "data": {
+   "srcip": "203.0.113.45",
+   "srcport": "42590",
+   "dstuser": "root"
+  },
+  "location": "/var/log/auth.log"
+ },
+ {
+  "timestamp": "2026-01-15T10:07:01.000+0000",
+  "rule": {
+   "level": 5,
+   "description": "sshd: authentication failed.",
+   "id": "5716",
+   "firedtimes": 1,
+   "mail": false,
+   "groups": [
+    "syslog",
+    "sshd",
+    "authentication_failed"
+   ],
+   "mitre": {
+    "id": [
+     "T1110.001",
+     "T1021.004"
+    ]
+   }
+  },
+  "agent": {
+   "id": "003",
+   "name": "bastion-01",
+   "ip": "10.10.0.5"
+  },
+  "manager": {
+   "name": "wazuh-manager"
+  },
+  "id": "1768471621.100052",
+  "full_log": "Jan 15 10:07:01 bastion-01 sshd[21115]: Failed password for admin from 203.0.113.45 port 58670 ssh2",
+  "predecoder": {
+   "program_name": "sshd",
+   "timestamp": "Jan 15 10:07:01",
+   "hostname": "bastion-01"
+  },
+  "decoder": {
+   "parent": "sshd",
+   "name": "sshd"
+  },
+  "data": {
+   "srcip": "203.0.113.45",
+   "srcport": "58670",
+   "dstuser": "admin"
+  },
+  "location": "/var/log/auth.log"
+ },
+ {
+  "timestamp": "2026-01-15T10:07:10.000+0000",
+  "rule": {
+   "level": 5,
+   "description": "sshd: authentication failed.",
+   "id": "5716",
+   "firedtimes": 1,
+   "mail": false,
+   "groups": [
+    "syslog",
+    "sshd",
+    "authentication_failed"
+   ],
+   "mitre": {
+    "id": [
+     "T1110.001",
+     "T1021.004"
+    ]
+   }
+  },
+  "agent": {
+   "id": "003",
+   "name": "bastion-01",
+   "ip": "10.10.0.5"
+  },
+  "manager": {
+   "name": "wazuh-manager"
+  },
+  "id": "1768471630.100053",
+  "full_log": "Jan 15 10:07:10 bastion-01 sshd[52170]: Failed password for ubuntu from 203.0.113.45 port 50652 ssh2",
+  "predecoder": {
+   "program_name": "sshd",
+   "timestamp": "Jan 15 10:07:10",
+   "hostname": "bastion-01"
+  },
+  "decoder": {
+   "parent": "sshd",
+   "name": "sshd"
+  },
+  "data": {
+   "srcip": "203.0.113.45",
+   "srcport": "50652",
+   "dstuser": "ubuntu"
+  },
+  "location": "/var/log/auth.log"
+ },
+ {
+  "timestamp": "2026-01-15T10:07:19.000+0000",
+  "rule": {
+   "level": 10,
+   "description": "sshd: brute force trying to get access to the system. Non existent user.",
+   "id": "5712",
+   "firedtimes": 1,
+   "mail": false,
+   "groups": [
+    "syslog",
+    "sshd",
+    "authentication_failures"
+   ],
+   "mitre": {
+    "id": [
+     "T1110"
+    ]
+   }
+  },
+  "agent": {
+   "id": "003",
+   "name": "bastion-01",
+   "ip": "10.10.0.5"
+  },
+  "manager": {
+   "name": "wazuh-manager"
+  },
+  "id": "1768471639.100054",
+  "full_log": "Jan 15 10:07:19 bastion-01 sshd[58278]: Failed password for invalid user pi from 203.0.113.45 port 56371 ssh2",
+  "predecoder": {
+   "program_name": "sshd",
+   "timestamp": "Jan 15 10:07:19",
+   "hostname": "bastion-01"
+  },
+  "decoder": {
+   "parent": "sshd",
+   "name": "sshd"
+  },
+  "data": {
+   "srcip": "203.0.113.45",
+   "srcport": "56371",
+   "dstuser": "pi"
+  },
+  "location": "/var/log/auth.log"
+ },
+ {
+  "timestamp": "2026-01-15T11:30:13.000+0000",
+  "rule": {
+   "level": 5,
+   "description": "sshd: authentication failed.",
+   "id": "5716",
+   "firedtimes": 1,
+   "mail": false,
+   "groups": [
+    "syslog",
+    "sshd",
+    "authentication_failed"
+   ],
+   "mitre": {
+    "id": [
+     "T1110.001",
+     "T1021.004"
+    ]
+   }
+  },
+  "agent": {
+   "id": "002",
+   "name": "db-prod-02",
+   "ip": "10.10.2.15"
+  },
+  "manager": {
+   "name": "wazuh-manager"
+  },
+  "id": "1768476613.100055",
+  "full_log": "Jan 15 11:30:13 db-prod-02 sshd[61113]: Failed password for alice from 198.51.100.77 port 44751 ssh2",
+  "predecoder": {
+   "program_name": "sshd",
+   "timestamp": "Jan 15 11:30:13",
+   "hostname": "db-prod-02"
+  },
+  "decoder": {
+   "parent": "sshd",
+   "name": "sshd"
+  },
+  "data": {
+   "srcip": "198.51.100.77",
+   "srcport": "44751",
+   "dstuser": "alice"
+  },
+  "location": "/var/log/auth.log"
+ },
+ {
+  "timestamp": "2026-01-15T11:30:25.000+0000",
+  "rule": {
+   "level": 5,
+   "description": "sshd: authentication failed.",
+   "id": "5716",
+   "firedtimes": 1,
+   "mail": false,
+   "groups": [
+    "syslog",
+    "sshd",
+    "authentication_failed"
+   ],
+   "mitre": {
+    "id": [
+     "T1110.001",
+     "T1021.004"
+    ]
+   }
+  },
+  "agent": {
+   "id": "002",
+   "name": "db-prod-02",
+   "ip": "10.10.2.15"
+  },
+  "manager": {
+   "name": "wazuh-manager"
+  },
+  "id": "1768476625.100056",
+  "full_log": "Jan 15 11:30:25 db-prod-02 sshd[39019]: Failed password for bob from 198.51.100.77 port 58840 ssh2",
+  "predecoder": {
+   "program_name": "sshd",
+   "timestamp": "Jan 15 11:30:25",
+   "hostname": "db-prod-02"
+  },
+  "decoder": {
+   "parent": "sshd",
+   "name": "sshd"
+  },
+  "data": {
+   "srcip": "198.51.100.77",
+   "srcport": "58840",
+   "dstuser": "bob"
+  },
+  "location": "/var/log/auth.log"
+ },
+ {
+  "timestamp": "2026-01-15T11:30:39.000+0000",
+  "rule": {
+   "level": 5,
+   "description": "sshd: authentication failed.",
+   "id": "5716",
+   "firedtimes": 1,
+   "mail": false,
+   "groups": [
+    "syslog",
+    "sshd",
+    "authentication_failed"
+   ],
+   "mitre": {
+    "id": [
+     "T1110.001",
+     "T1021.004"
+    ]
+   }
+  },
+  "agent": {
+   "id": "002",
+   "name": "db-prod-02",
+   "ip": "10.10.2.15"
+  },
+  "manager": {
+   "name": "wazuh-manager"
+  },
+  "id": "1768476639.100057",
+  "full_log": "Jan 15 11:30:39 db-prod-02 sshd[10441]: Failed password for carol from 198.51.100.77 port 54917 ssh2",
+  "predecoder": {
+   "program_name": "sshd",
+   "timestamp": "Jan 15 11:30:39",
+   "hostname": "db-prod-02"
+  },
+  "decoder": {
+   "parent": "sshd",
+   "name": "sshd"
+  },
+  "data": {
+   "srcip": "198.51.100.77",
+   "srcport": "54917",
+   "dstuser": "carol"
+  },
+  "location": "/var/log/auth.log"
+ },
+ {
+  "timestamp": "2026-01-15T11:30:56.000+0000",
+  "rule": {
+   "level": 5,
+   "description": "sshd: authentication failed.",
+   "id": "5716",
+   "firedtimes": 1,
+   "mail": false,
+   "groups": [
+    "syslog",
+    "sshd",
+    "authentication_failed"
+   ],
+   "mitre": {
+    "id": [
+     "T1110.001",
+     "T1021.004"
+    ]
+   }
+  },
+  "agent": {
+   "id": "001",
+   "name": "web-prod-01",
+   "ip": "10.10.1.21"
+  },
+  "manager": {
+   "name": "wazuh-manager"
+  },
+  "id": "1768476656.100058",
+  "full_log": "Jan 15 11:30:56 web-prod-01 sshd[50977]: Failed password for dave from 198.51.100.77 port 48063 ssh2",
+  "predecoder": {
+   "program_name": "sshd",
+   "timestamp": "Jan 15 11:30:56",
+   "hostname": "web-prod-01"
+  },
+  "decoder": {
+   "parent": "sshd",
+   "name": "sshd"
+  },
+  "data": {
+   "srcip": "198.51.100.77",
+   "srcport": "48063",
+   "dstuser": "dave"
+  },
+  "location": "/var/log/auth.log"
+ },
+ {
+  "timestamp": "2026-01-15T11:31:15.000+0000",
+  "rule": {
+   "level": 5,
+   "description": "sshd: authentication failed.",
+   "id": "5716",
+   "firedtimes": 1,
+   "mail": false,
+   "groups": [
+    "syslog",
+    "sshd",
+    "authentication_failed"
+   ],
+   "mitre": {
+    "id": [
+     "T1110.001",
+     "T1021.004"
+    ]
+   }
+  },
+  "agent": {
+   "id": "001",
+   "name": "web-prod-01",
+   "ip": "10.10.1.21"
+  },
+  "manager": {
+   "name": "wazuh-manager"
+  },
+  "id": "1768476675.100059",
+  "full_log": "Jan 15 11:31:15 web-prod-01 sshd[26259]: Failed password for svc_backup from 198.51.100.77 port 45513 ssh2",
+  "predecoder": {
+   "program_name": "sshd",
+   "timestamp": "Jan 15 11:31:15",
+   "hostname": "web-prod-01"
+  },
+  "decoder": {
+   "parent": "sshd",
+   "name": "sshd"
+  },
+  "data": {
+   "srcip": "198.51.100.77",
+   "srcport": "45513",
+   "dstuser": "svc_backup"
+  },
+  "location": "/var/log/auth.log"
+ },
+ {
+  "timestamp": "2026-01-15T11:31:34.000+0000",
+  "rule": {
+   "level": 5,
+   "description": "sshd: authentication failed.",
+   "id": "5716",
+   "firedtimes": 1,
+   "mail": false,
+   "groups": [
+    "syslog",
+    "sshd",
+    "authentication_failed"
+   ],
+   "mitre": {
+    "id": [
+     "T1110.001",
+     "T1021.004"
+    ]
+   }
+  },
+  "agent": {
+   "id": "002",
+   "name": "db-prod-02",
+   "ip": "10.10.2.15"
+  },
+  "manager": {
+   "name": "wazuh-manager"
+  },
+  "id": "1768476694.100060",
+  "full_log": "Jan 15 11:31:34 db-prod-02 sshd[31197]: Failed password for jenkins from 198.51.100.77 port 35625 ssh2",
+  "predecoder": {
+   "program_name": "sshd",
+   "timestamp": "Jan 15 11:31:34",
+   "hostname": "db-prod-02"
+  },
+  "decoder": {
+   "parent": "sshd",
+   "name": "sshd"
+  },
+  "data": {
+   "srcip": "198.51.100.77",
+   "srcport": "35625",
+   "dstuser": "jenkins"
+  },
+  "location": "/var/log/auth.log"
+ },
+ {
+  "timestamp": "2026-01-15T11:31:53.000+0000",
+  "rule": {
+   "level": 5,
+   "description": "sshd: authentication failed.",
+   "id": "5716",
+   "firedtimes": 1,
+   "mail": false,
+   "groups": [
+    "syslog",
+    "sshd",
+    "authentication_failed"
+   ],
+   "mitre": {
+    "id": [
+     "T1110.001",
+     "T1021.004"
+    ]
+   }
+  },
+  "agent": {
+   "id": "001",
+   "name": "web-prod-01",
+   "ip": "10.10.1.21"
+  },
+  "manager": {
+   "name": "wazuh-manager"
+  },
+  "id": "1768476713.100061",
+  "full_log": "Jan 15 11:31:53 web-prod-01 sshd[23445]: Failed password for deploy from 198.51.100.77 port 30188 ssh2",
+  "predecoder": {
+   "program_name": "sshd",
+   "timestamp": "Jan 15 11:31:53",
+   "hostname": "web-prod-01"
+  },
+  "decoder": {
+   "parent": "sshd",
+   "name": "sshd"
+  },
+  "data": {
+   "srcip": "198.51.100.77",
+   "srcport": "30188",
+   "dstuser": "deploy"
+  },
+  "location": "/var/log/auth.log"
+ },
+ {
+  "timestamp": "2026-01-15T11:32:02.000+0000",
+  "rule": {
+   "level": 5,
+   "description": "sshd: authentication failed.",
+   "id": "5716",
+   "firedtimes": 1,
+   "mail": false,
+   "groups": [
+    "syslog",
+    "sshd",
+    "authentication_failed"
+   ],
+   "mitre": {
+    "id": [
+     "T1110.001",
+     "T1021.004"
+    ]
+   }
+  },
+  "agent": {
+   "id": "002",
+   "name": "db-prod-02",
+   "ip": "10.10.2.15"
+  },
+  "manager": {
+   "name": "wazuh-manager"
+  },
+  "id": "1768476722.100062",
+  "full_log": "Jan 15 11:32:02 db-prod-02 sshd[33225]: Failed password for admin from 198.51.100.77 port 48036 ssh2",
+  "predecoder": {
+   "program_name": "sshd",
+   "timestamp": "Jan 15 11:32:02",
+   "hostname": "db-prod-02"
+  },
+  "decoder": {
+   "parent": "sshd",
+   "name": "sshd"
+  },
+  "data": {
+   "srcip": "198.51.100.77",
+   "srcport": "48036",
+   "dstuser": "admin"
+  },
+  "location": "/var/log/auth.log"
+ },
+ {
+  "timestamp": "2026-01-15T11:32:18.000+0000",
+  "rule": {
+   "level": 5,
+   "description": "sshd: Attempt to login using a non-existent user",
+   "id": "5710",
+   "firedtimes": 1,
+   "mail": false,
+   "groups": [
+    "syslog",
+    "sshd",
+    "authentication_failed",
+    "invalid_login"
+   ],
+   "mitre": {
+    "id": [
+     "T1110.001",
+     "T1021.004"
+    ]
+   }
+  },
+  "agent": {
+   "id": "001",
+   "name": "web-prod-01",
+   "ip": "10.10.1.21"
+  },
+  "manager": {
+   "name": "wazuh-manager"
+  },
+  "id": "1768476738.100063",
+  "full_log": "Jan 15 11:32:18 web-prod-01 sshd[10144]: Failed password for invalid user oracle from 198.51.100.77 port 55477 ssh2",
+  "predecoder": {
+   "program_name": "sshd",
+   "timestamp": "Jan 15 11:32:18",
+   "hostname": "web-prod-01"
+  },
+  "decoder": {
+   "parent": "sshd",
+   "name": "sshd"
+  },
+  "data": {
+   "srcip": "198.51.100.77",
+   "srcport": "55477",
+   "dstuser": "oracle"
+  },
+  "location": "/var/log/auth.log"
+ },
+ {
+  "timestamp": "2026-01-15T11:32:26.000+0000",
+  "rule": {
+   "level": 5,
+   "description": "sshd: authentication failed.",
+   "id": "5716",
+   "firedtimes": 1,
+   "mail": false,
+   "groups": [
+    "syslog",
+    "sshd",
+    "authentication_failed"
+   ],
+   "mitre": {
+    "id": [
+     "T1110.001",
+     "T1021.004"
+    ]
+   }
+  },
+  "agent": {
+   "id": "001",
+   "name": "web-prod-01",
+   "ip": "10.10.1.21"
+  },
+  "manager": {
+   "name": "wazuh-manager"
+  },
+  "id": "1768476746.100064",
+  "full_log": "Jan 15 11:32:26 web-prod-01 sshd[39086]: Failed password for postgres from 198.51.100.77 port 63048 ssh2",
+  "predecoder": {
+   "program_name": "sshd",
+   "timestamp": "Jan 15 11:32:26",
+   "hostname": "web-prod-01"
+  },
+  "decoder": {
+   "parent": "sshd",
+   "name": "sshd"
+  },
+  "data": {
+   "srcip": "198.51.100.77",
+   "srcport": "63048",
+   "dstuser": "postgres"
+  },
+  "location": "/var/log/auth.log"
+ },
+ {
+  "timestamp": "2026-01-15T11:32:40.000+0000",
+  "rule": {
+   "level": 5,
+   "description": "sshd: Attempt to login using a non-existent user",
+   "id": "5710",
+   "firedtimes": 1,
+   "mail": false,
+   "groups": [
+    "syslog",
+    "sshd",
+    "authentication_failed",
+    "invalid_login"
+   ],
+   "mitre": {
+    "id": [
+     "T1110.001",
+     "T1021.004"
+    ]
+   }
+  },
+  "agent": {
+   "id": "001",
+   "name": "web-prod-01",
+   "ip": "10.10.1.21"
+  },
+  "manager": {
+   "name": "wazuh-manager"
+  },
+  "id": "1768476760.100065",
+  "full_log": "Jan 15 11:32:40 web-prod-01 sshd[42909]: Failed password for invalid user test from 198.51.100.77 port 42815 ssh2",
+  "predecoder": {
+   "program_name": "sshd",
+   "timestamp": "Jan 15 11:32:40",
+   "hostname": "web-prod-01"
+  },
+  "decoder": {
+   "parent": "sshd",
+   "name": "sshd"
+  },
+  "data": {
+   "srcip": "198.51.100.77",
+   "srcport": "42815",
+   "dstuser": "test"
+  },
+  "location": "/var/log/auth.log"
+ },
+ {
+  "timestamp": "2026-01-15T11:32:55.000+0000",
+  "rule": {
+   "level": 5,
+   "description": "sshd: Attempt to login using a non-existent user",
+   "id": "5710",
+   "firedtimes": 1,
+   "mail": false,
+   "groups": [
+    "syslog",
+    "sshd",
+    "authentication_failed",
+    "invalid_login"
+   ],
+   "mitre": {
+    "id": [
+     "T1110.001",
+     "T1021.004"
+    ]
+   }
+  },
+  "agent": {
+   "id": "002",
+   "name": "db-prod-02",
+   "ip": "10.10.2.15"
+  },
+  "manager": {
+   "name": "wazuh-manager"
+  },
+  "id": "1768476775.100066",
+  "full_log": "Jan 15 11:32:55 db-prod-02 sshd[44712]: Failed password for invalid user guest from 198.51.100.77 port 37450 ssh2",
+  "predecoder": {
+   "program_name": "sshd",
+   "timestamp": "Jan 15 11:32:55",
+   "hostname": "db-prod-02"
+  },
+  "decoder": {
+   "parent": "sshd",
+   "name": "sshd"
+  },
+  "data": {
+   "srcip": "198.51.100.77",
+   "srcport": "37450",
+   "dstuser": "guest"
+  },
+  "location": "/var/log/auth.log"
+ },
+ {
+  "timestamp": "2026-01-15T11:33:06.000+0000",
+  "rule": {
+   "level": 5,
+   "description": "sshd: authentication failed.",
+   "id": "5716",
+   "firedtimes": 1,
+   "mail": false,
+   "groups": [
+    "syslog",
+    "sshd",
+    "authentication_failed"
+   ],
+   "mitre": {
+    "id": [
+     "T1110.001",
+     "T1021.004"
+    ]
+   }
+  },
+  "agent": {
+   "id": "001",
+   "name": "web-prod-01",
+   "ip": "10.10.1.21"
+  },
+  "manager": {
+   "name": "wazuh-manager"
+  },
+  "id": "1768476786.100067",
+  "full_log": "Jan 15 11:33:06 web-prod-01 sshd[4424]: Failed password for ubuntu from 198.51.100.77 port 49745 ssh2",
+  "predecoder": {
+   "program_name": "sshd",
+   "timestamp": "Jan 15 11:33:06",
+   "hostname": "web-prod-01"
+  },
+  "decoder": {
+   "parent": "sshd",
+   "name": "sshd"
+  },
+  "data": {
+   "srcip": "198.51.100.77",
+   "srcport": "49745",
+   "dstuser": "ubuntu"
+  },
+  "location": "/var/log/auth.log"
+ },
+ {
+  "timestamp": "2026-01-15T11:33:21.000+0000",
+  "rule": {
+   "level": 5,
+   "description": "sshd: Attempt to login using a non-existent user",
+   "id": "5710",
+   "firedtimes": 1,
+   "mail": false,
+   "groups": [
+    "syslog",
+    "sshd",
+    "authentication_failed",
+    "invalid_login"
+   ],
+   "mitre": {
+    "id": [
+     "T1110.001",
+     "T1021.004"
+    ]
+   }
+  },
+  "agent": {
+   "id": "002",
+   "name": "db-prod-02",
+   "ip": "10.10.2.15"
+  },
+  "manager": {
+   "name": "wazuh-manager"
+  },
+  "id": "1768476801.100068",
+  "full_log": "Jan 15 11:33:21 db-prod-02 sshd[24308]: Failed password for invalid user support from 198.51.100.77 port 43924 ssh2",
+  "predecoder": {
+   "program_name": "sshd",
+   "timestamp": "Jan 15 11:33:21",
+   "hostname": "db-prod-02"
+  },
+  "decoder": {
+   "parent": "sshd",
+   "name": "sshd"
+  },
+  "data": {
+   "srcip": "198.51.100.77",
+   "srcport": "43924",
+   "dstuser": "support"
+  },
+  "location": "/var/log/auth.log"
+ },
+ {
+  "timestamp": "2026-01-15T11:33:37.000+0000",
+  "rule": {
+   "level": 5,
+   "description": "sshd: authentication failed.",
+   "id": "5716",
+   "firedtimes": 1,
+   "mail": false,
+   "groups": [
+    "syslog",
+    "sshd",
+    "authentication_failed"
+   ],
+   "mitre": {
+    "id": [
+     "T1110.001",
+     "T1021.004"
+    ]
+   }
+  },
+  "agent": {
+   "id": "001",
+   "name": "web-prod-01",
+   "ip": "10.10.1.21"
+  },
+  "manager": {
+   "name": "wazuh-manager"
+  },
+  "id": "1768476817.100069",
+  "full_log": "Jan 15 11:33:37 web-prod-01 sshd[61878]: Failed password for hr_admin from 198.51.100.77 port 51521 ssh2",
+  "predecoder": {
+   "program_name": "sshd",
+   "timestamp": "Jan 15 11:33:37",
+   "hostname": "web-prod-01"
+  },
+  "decoder": {
+   "parent": "sshd",
+   "name": "sshd"
+  },
+  "data": {
+   "srcip": "198.51.100.77",
+   "srcport": "51521",
+   "dstuser": "hr_admin"
+  },
+  "location": "/var/log/auth.log"
+ },
+ {
+  "timestamp": "2026-01-15T11:33:55.000+0000",
+  "rule": {
+   "level": 5,
+   "description": "sshd: authentication failed.",
+   "id": "5716",
+   "firedtimes": 1,
+   "mail": false,
+   "groups": [
+    "syslog",
+    "sshd",
+    "authentication_failed"
+   ],
+   "mitre": {
+    "id": [
+     "T1110.001",
+     "T1021.004"
+    ]
+   }
+  },
+  "agent": {
+   "id": "002",
+   "name": "db-prod-02",
+   "ip": "10.10.2.15"
+  },
+  "manager": {
+   "name": "wazuh-manager"
+  },
+  "id": "1768476835.100070",
+  "full_log": "Jan 15 11:33:55 db-prod-02 sshd[34149]: Failed password for bob from 198.51.100.77 port 39996 ssh2",
+  "predecoder": {
+   "program_name": "sshd",
+   "timestamp": "Jan 15 11:33:55",
+   "hostname": "db-prod-02"
+  },
+  "decoder": {
+   "parent": "sshd",
+   "name": "sshd"
+  },
+  "data": {
+   "srcip": "198.51.100.77",
+   "srcport": "39996",
+   "dstuser": "bob"
+  },
+  "location": "/var/log/auth.log"
+ },
+ {
+  "timestamp": "2026-01-15T11:34:13.000+0000",
+  "rule": {
+   "level": 5,
+   "description": "sshd: authentication failed.",
+   "id": "5716",
+   "firedtimes": 1,
+   "mail": false,
+   "groups": [
+    "syslog",
+    "sshd",
+    "authentication_failed"
+   ],
+   "mitre": {
+    "id": [
+     "T1110.001",
+     "T1021.004"
+    ]
+   }
+  },
+  "agent": {
+   "id": "002",
+   "name": "db-prod-02",
+   "ip": "10.10.2.15"
+  },
+  "manager": {
+   "name": "wazuh-manager"
+  },
+  "id": "1768476853.100071",
+  "full_log": "Jan 15 11:34:13 db-prod-02 sshd[43015]: Failed password for carol from 198.51.100.77 port 32832 ssh2",
+  "predecoder": {
+   "program_name": "sshd",
+   "timestamp": "Jan 15 11:34:13",
+   "hostname": "db-prod-02"
+  },
+  "decoder": {
+   "parent": "sshd",
+   "name": "sshd"
+  },
+  "data": {
+   "srcip": "198.51.100.77",
+   "srcport": "32832",
+   "dstuser": "carol"
+  },
+  "location": "/var/log/auth.log"
+ },
+ {
+  "timestamp": "2026-01-15T11:34:25.000+0000",
+  "rule": {
+   "level": 5,
+   "description": "sshd: authentication failed.",
+   "id": "5716",
+   "firedtimes": 1,
+   "mail": false,
+   "groups": [
+    "syslog",
+    "sshd",
+    "authentication_failed"
+   ],
+   "mitre": {
+    "id": [
+     "T1110.001",
+     "T1021.004"
+    ]
+   }
+  },
+  "agent": {
+   "id": "001",
+   "name": "web-prod-01",
+   "ip": "10.10.1.21"
+  },
+  "manager": {
+   "name": "wazuh-manager"
+  },
+  "id": "1768476865.100072",
+  "full_log": "Jan 15 11:34:25 web-prod-01 sshd[10744]: Failed password for dave from 198.51.100.77 port 31038 ssh2",
+  "predecoder": {
+   "program_name": "sshd",
+   "timestamp": "Jan 15 11:34:25",
+   "hostname": "web-prod-01"
+  },
+  "decoder": {
+   "parent": "sshd",
+   "name": "sshd"
+  },
+  "data": {
+   "srcip": "198.51.100.77",
+   "srcport": "31038",
+   "dstuser": "dave"
+  },
+  "location": "/var/log/auth.log"
+ },
+ {
+  "timestamp": "2026-01-15T11:34:43.000+0000",
+  "rule": {
+   "level": 5,
+   "description": "sshd: authentication failed.",
+   "id": "5716",
+   "firedtimes": 1,
+   "mail": false,
+   "groups": [
+    "syslog",
+    "sshd",
+    "authentication_failed"
+   ],
+   "mitre": {
+    "id": [
+     "T1110.001",
+     "T1021.004"
+    ]
+   }
+  },
+  "agent": {
+   "id": "002",
+   "name": "db-prod-02",
+   "ip": "10.10.2.15"
+  },
+  "manager": {
+   "name": "wazuh-manager"
+  },
+  "id": "1768476883.100073",
+  "full_log": "Jan 15 11:34:43 db-prod-02 sshd[61980]: Failed password for jenkins from 198.51.100.77 port 62041 ssh2",
+  "predecoder": {
+   "program_name": "sshd",
+   "timestamp": "Jan 15 11:34:43",
+   "hostname": "db-prod-02"
+  },
+  "decoder": {
+   "parent": "sshd",
+   "name": "sshd"
+  },
+  "data": {
+   "srcip": "198.51.100.77",
+   "srcport": "62041",
+   "dstuser": "jenkins"
+  },
+  "location": "/var/log/auth.log"
+ },
+ {
+  "timestamp": "2026-01-15T11:35:02.000+0000",
+  "rule": {
+   "level": 5,
+   "description": "sshd: authentication failed.",
+   "id": "5716",
+   "firedtimes": 1,
+   "mail": false,
+   "groups": [
+    "syslog",
+    "sshd",
+    "authentication_failed"
+   ],
+   "mitre": {
+    "id": [
+     "T1110.001",
+     "T1021.004"
+    ]
+   }
+  },
+  "agent": {
+   "id": "001",
+   "name": "web-prod-01",
+   "ip": "10.10.1.21"
+  },
+  "manager": {
+   "name": "wazuh-manager"
+  },
+  "id": "1768476902.100074",
+  "full_log": "Jan 15 11:35:02 web-prod-01 sshd[12486]: Failed password for deploy from 198.51.100.77 port 31366 ssh2",
+  "predecoder": {
+   "program_name": "sshd",
+   "timestamp": "Jan 15 11:35:02",
+   "hostname": "web-prod-01"
+  },
+  "decoder": {
+   "parent": "sshd",
+   "name": "sshd"
+  },
+  "data": {
+   "srcip": "198.51.100.77",
+   "srcport": "31366",
+   "dstuser": "deploy"
+  },
+  "location": "/var/log/auth.log"
+ },
+ {
+  "timestamp": "2026-01-15T11:35:12.000+0000",
+  "rule": {
+   "level": 5,
+   "description": "sshd: authentication failed.",
+   "id": "5716",
+   "firedtimes": 1,
+   "mail": false,
+   "groups": [
+    "syslog",
+    "sshd",
+    "authentication_failed"
+   ],
+   "mitre": {
+    "id": [
+     "T1110.001",
+     "T1021.004"
+    ]
+   }
+  },
+  "agent": {
+   "id": "002",
+   "name": "db-prod-02",
+   "ip": "10.10.2.15"
+  },
+  "manager": {
+   "name": "wazuh-manager"
+  },
+  "id": "1768476912.100075",
+  "full_log": "Jan 15 11:35:12 db-prod-02 sshd[50271]: Failed password for admin from 198.51.100.77 port 45535 ssh2",
+  "predecoder": {
+   "program_name": "sshd",
+   "timestamp": "Jan 15 11:35:12",
+   "hostname": "db-prod-02"
+  },
+  "decoder": {
+   "parent": "sshd",
+   "name": "sshd"
+  },
+  "data": {
+   "srcip": "198.51.100.77",
+   "srcport": "45535",
+   "dstuser": "admin"
+  },
+  "location": "/var/log/auth.log"
+ },
+ {
+  "timestamp": "2026-01-15T11:35:27.000+0000",
+  "rule": {
+   "level": 5,
+   "description": "sshd: Attempt to login using a non-existent user",
+   "id": "5710",
+   "firedtimes": 1,
+   "mail": false,
+   "groups": [
+    "syslog",
+    "sshd",
+    "authentication_failed",
+    "invalid_login"
+   ],
+   "mitre": {
+    "id": [
+     "T1110.001",
+     "T1021.004"
+    ]
+   }
+  },
+  "agent": {
+   "id": "001",
+   "name": "web-prod-01",
+   "ip": "10.10.1.21"
+  },
+  "manager": {
+   "name": "wazuh-manager"
+  },
+  "id": "1768476927.100076",
+  "full_log": "Jan 15 11:35:27 web-prod-01 sshd[47700]: Failed password for invalid user test from 198.51.100.77 port 60209 ssh2",
+  "predecoder": {
+   "program_name": "sshd",
+   "timestamp": "Jan 15 11:35:27",
+   "hostname": "web-prod-01"
+  },
+  "decoder": {
+   "parent": "sshd",
+   "name": "sshd"
+  },
+  "data": {
+   "srcip": "198.51.100.77",
+   "srcport": "60209",
+   "dstuser": "test"
+  },
+  "location": "/var/log/auth.log"
+ },
+ {
+  "timestamp": "2026-01-15T11:35:45.000+0000",
+  "rule": {
+   "level": 5,
+   "description": "sshd: Attempt to login using a non-existent user",
+   "id": "5710",
+   "firedtimes": 1,
+   "mail": false,
+   "groups": [
+    "syslog",
+    "sshd",
+    "authentication_failed",
+    "invalid_login"
+   ],
+   "mitre": {
+    "id": [
+     "T1110.001",
+     "T1021.004"
+    ]
+   }
+  },
+  "agent": {
+   "id": "002",
+   "name": "db-prod-02",
+   "ip": "10.10.2.15"
+  },
+  "manager": {
+   "name": "wazuh-manager"
+  },
+  "id": "1768476945.100077",
+  "full_log": "Jan 15 11:35:45 db-prod-02 sshd[50305]: Failed password for invalid user guest from 198.51.100.77 port 50113 ssh2",
+  "predecoder": {
+   "program_name": "sshd",
+   "timestamp": "Jan 15 11:35:45",
+   "hostname": "db-prod-02"
+  },
+  "decoder": {
+   "parent": "sshd",
+   "name": "sshd"
+  },
+  "data": {
+   "srcip": "198.51.100.77",
+   "srcport": "50113",
+   "dstuser": "guest"
+  },
+  "location": "/var/log/auth.log"
+ },
+ {
+  "timestamp": "2026-01-15T11:35:58.000+0000",
+  "rule": {
+   "level": 5,
+   "description": "sshd: Attempt to login using a non-existent user",
+   "id": "5710",
+   "firedtimes": 1,
+   "mail": false,
+   "groups": [
+    "syslog",
+    "sshd",
+    "authentication_failed",
+    "invalid_login"
+   ],
+   "mitre": {
+    "id": [
+     "T1110.001",
+     "T1021.004"
+    ]
+   }
+  },
+  "agent": {
+   "id": "002",
+   "name": "db-prod-02",
+   "ip": "10.10.2.15"
+  },
+  "manager": {
+   "name": "wazuh-manager"
+  },
+  "id": "1768476958.100078",
+  "full_log": "Jan 15 11:35:58 db-prod-02 sshd[52444]: Failed password for invalid user support from 198.51.100.77 port 36714 ssh2",
+  "predecoder": {
+   "program_name": "sshd",
+   "timestamp": "Jan 15 11:35:58",
+   "hostname": "db-prod-02"
+  },
+  "decoder": {
+   "parent": "sshd",
+   "name": "sshd"
+  },
+  "data": {
+   "srcip": "198.51.100.77",
+   "srcport": "36714",
+   "dstuser": "support"
+  },
+  "location": "/var/log/auth.log"
+ },
+ {
+  "timestamp": "2026-01-15T13:15:10.000+0000",
+  "rule": {
+   "level": 5,
+   "description": "sshd: authentication failed.",
+   "id": "5716",
+   "firedtimes": 1,
+   "mail": false,
+   "groups": [
+    "syslog",
+    "sshd",
+    "authentication_failed"
+   ],
+   "mitre": {
+    "id": [
+     "T1110.001",
+     "T1021.004"
+    ]
+   }
+  },
+  "agent": {
+   "id": "001",
+   "name": "web-prod-01",
+   "ip": "10.10.1.21"
+  },
+  "manager": {
+   "name": "wazuh-manager"
+  },
+  "id": "1768482910.100079",
+  "full_log": "Jan 15 13:15:10 web-prod-01 sshd[42301]: Failed password for deploy from 192.0.2.150 port 49612 ssh2",
+  "predecoder": {
+   "program_name": "sshd",
+   "timestamp": "Jan 15 13:15:10",
+   "hostname": "web-prod-01"
+  },
+  "decoder": {
+   "parent": "sshd",
+   "name": "sshd"
+  },
+  "data": {
+   "srcip": "192.0.2.150",
+   "srcport": "49612",
+   "dstuser": "deploy"
+  },
+  "location": "/var/log/auth.log"
+ },
+ {
+  "timestamp": "2026-01-15T13:15:26.000+0000",
+  "rule": {
+   "level": 5,
+   "description": "sshd: authentication failed.",
+   "id": "5716",
+   "firedtimes": 1,
+   "mail": false,
+   "groups": [
+    "syslog",
+    "sshd",
+    "authentication_failed"
+   ],
+   "mitre": {
+    "id": [
+     "T1110.001",
+     "T1021.004"
+    ]
+   }
+  },
+  "agent": {
+   "id": "001",
+   "name": "web-prod-01",
+   "ip": "10.10.1.21"
+  },
+  "manager": {
+   "name": "wazuh-manager"
+  },
+  "id": "1768482926.100080",
+  "full_log": "Jan 15 13:15:26 web-prod-01 sshd[45843]: Failed password for deploy from 192.0.2.150 port 40284 ssh2",
+  "predecoder": {
+   "program_name": "sshd",
+   "timestamp": "Jan 15 13:15:26",
+   "hostname": "web-prod-01"
+  },
+  "decoder": {
+   "parent": "sshd",
+   "name": "sshd"
+  },
+  "data": {
+   "srcip": "192.0.2.150",
+   "srcport": "40284",
+   "dstuser": "deploy"
+  },
+  "location": "/var/log/auth.log"
+ },
+ {
+  "timestamp": "2026-01-15T13:15:42.000+0000",
+  "rule": {
+   "level": 5,
+   "description": "sshd: authentication failed.",
+   "id": "5716",
+   "firedtimes": 1,
+   "mail": false,
+   "groups": [
+    "syslog",
+    "sshd",
+    "authentication_failed"
+   ],
+   "mitre": {
+    "id": [
+     "T1110.001",
+     "T1021.004"
+    ]
+   }
+  },
+  "agent": {
+   "id": "001",
+   "name": "web-prod-01",
+   "ip": "10.10.1.21"
+  },
+  "manager": {
+   "name": "wazuh-manager"
+  },
+  "id": "1768482942.100081",
+  "full_log": "Jan 15 13:15:42 web-prod-01 sshd[6130]: Failed password for deploy from 192.0.2.150 port 36982 ssh2",
+  "predecoder": {
+   "program_name": "sshd",
+   "timestamp": "Jan 15 13:15:42",
+   "hostname": "web-prod-01"
+  },
+  "decoder": {
+   "parent": "sshd",
+   "name": "sshd"
+  },
+  "data": {
+   "srcip": "192.0.2.150",
+   "srcport": "36982",
+   "dstuser": "deploy"
+  },
+  "location": "/var/log/auth.log"
+ },
+ {
+  "timestamp": "2026-01-15T13:15:57.000+0000",
+  "rule": {
+   "level": 5,
+   "description": "sshd: authentication failed.",
+   "id": "5716",
+   "firedtimes": 1,
+   "mail": false,
+   "groups": [
+    "syslog",
+    "sshd",
+    "authentication_failed"
+   ],
+   "mitre": {
+    "id": [
+     "T1110.001",
+     "T1021.004"
+    ]
+   }
+  },
+  "agent": {
+   "id": "001",
+   "name": "web-prod-01",
+   "ip": "10.10.1.21"
+  },
+  "manager": {
+   "name": "wazuh-manager"
+  },
+  "id": "1768482957.100082",
+  "full_log": "Jan 15 13:15:57 web-prod-01 sshd[38845]: Failed password for deploy from 192.0.2.150 port 56521 ssh2",
+  "predecoder": {
+   "program_name": "sshd",
+   "timestamp": "Jan 15 13:15:57",
+   "hostname": "web-prod-01"
+  },
+  "decoder": {
+   "parent": "sshd",
+   "name": "sshd"
+  },
+  "data": {
+   "srcip": "192.0.2.150",
+   "srcport": "56521",
+   "dstuser": "deploy"
+  },
+  "location": "/var/log/auth.log"
+ },
+ {
+  "timestamp": "2026-01-15T13:16:14.000+0000",
+  "rule": {
+   "level": 5,
+   "description": "sshd: authentication failed.",
+   "id": "5716",
+   "firedtimes": 1,
+   "mail": false,
+   "groups": [
+    "syslog",
+    "sshd",
+    "authentication_failed"
+   ],
+   "mitre": {
+    "id": [
+     "T1110.001",
+     "T1021.004"
+    ]
+   }
+  },
+  "agent": {
+   "id": "001",
+   "name": "web-prod-01",
+   "ip": "10.10.1.21"
+  },
+  "manager": {
+   "name": "wazuh-manager"
+  },
+  "id": "1768482974.100083",
+  "full_log": "Jan 15 13:16:14 web-prod-01 sshd[29221]: Failed password for deploy from 192.0.2.150 port 33858 ssh2",
+  "predecoder": {
+   "program_name": "sshd",
+   "timestamp": "Jan 15 13:16:14",
+   "hostname": "web-prod-01"
+  },
+  "decoder": {
+   "parent": "sshd",
+   "name": "sshd"
+  },
+  "data": {
+   "srcip": "192.0.2.150",
+   "srcport": "33858",
+   "dstuser": "deploy"
+  },
+  "location": "/var/log/auth.log"
+ },
+ {
+  "timestamp": "2026-01-15T13:16:31.000+0000",
+  "rule": {
+   "level": 5,
+   "description": "sshd: authentication failed.",
+   "id": "5716",
+   "firedtimes": 1,
+   "mail": false,
+   "groups": [
+    "syslog",
+    "sshd",
+    "authentication_failed"
+   ],
+   "mitre": {
+    "id": [
+     "T1110.001",
+     "T1021.004"
+    ]
+   }
+  },
+  "agent": {
+   "id": "001",
+   "name": "web-prod-01",
+   "ip": "10.10.1.21"
+  },
+  "manager": {
+   "name": "wazuh-manager"
+  },
+  "id": "1768482991.100084",
+  "full_log": "Jan 15 13:16:31 web-prod-01 sshd[22515]: Failed password for deploy from 192.0.2.150 port 57243 ssh2",
+  "predecoder": {
+   "program_name": "sshd",
+   "timestamp": "Jan 15 13:16:31",
+   "hostname": "web-prod-01"
+  },
+  "decoder": {
+   "parent": "sshd",
+   "name": "sshd"
+  },
+  "data": {
+   "srcip": "192.0.2.150",
+   "srcport": "57243",
+   "dstuser": "deploy"
+  },
+  "location": "/var/log/auth.log"
+ },
+ {
+  "timestamp": "2026-01-15T13:16:55.000+0000",
+  "rule": {
+   "level": 5,
+   "description": "sshd: authentication failed.",
+   "id": "5716",
+   "firedtimes": 1,
+   "mail": false,
+   "groups": [
+    "syslog",
+    "sshd",
+    "authentication_failed"
+   ],
+   "mitre": {
+    "id": [
+     "T1110.001",
+     "T1021.004"
+    ]
+   }
+  },
+  "agent": {
+   "id": "001",
+   "name": "web-prod-01",
+   "ip": "10.10.1.21"
+  },
+  "manager": {
+   "name": "wazuh-manager"
+  },
+  "id": "1768483015.100085",
+  "full_log": "Jan 15 13:16:55 web-prod-01 sshd[49795]: Failed password for deploy from 192.0.2.150 port 61004 ssh2",
+  "predecoder": {
+   "program_name": "sshd",
+   "timestamp": "Jan 15 13:16:55",
+   "hostname": "web-prod-01"
+  },
+  "decoder": {
+   "parent": "sshd",
+   "name": "sshd"
+  },
+  "data": {
+   "srcip": "192.0.2.150",
+   "srcport": "61004",
+   "dstuser": "deploy"
+  },
+  "location": "/var/log/auth.log"
+ },
+ {
+  "timestamp": "2026-01-15T13:17:11.000+0000",
+  "rule": {
+   "level": 10,
+   "description": "sshd: Multiple authentication failures.",
+   "id": "5720",
+   "firedtimes": 1,
+   "mail": false,
+   "groups": [
+    "syslog",
+    "sshd",
+    "authentication_failures"
+   ],
+   "mitre": {
+    "id": [
+     "T1110"
+    ]
+   }
+  },
+  "agent": {
+   "id": "001",
+   "name": "web-prod-01",
+   "ip": "10.10.1.21"
+  },
+  "manager": {
+   "name": "wazuh-manager"
+  },
+  "id": "1768483031.100086",
+  "full_log": "Jan 15 13:17:11 web-prod-01 sshd[5834]: Failed password for deploy from 192.0.2.150 port 34841 ssh2",
+  "predecoder": {
+   "program_name": "sshd",
+   "timestamp": "Jan 15 13:17:11",
+   "hostname": "web-prod-01"
+  },
+  "decoder": {
+   "parent": "sshd",
+   "name": "sshd"
+  },
+  "data": {
+   "srcip": "192.0.2.150",
+   "srcport": "34841",
+   "dstuser": "deploy"
+  },
+  "location": "/var/log/auth.log"
+ },
+ {
+  "timestamp": "2026-01-15T13:17:23.000+0000",
+  "rule": {
+   "level": 5,
+   "description": "sshd: authentication failed.",
+   "id": "5716",
+   "firedtimes": 1,
+   "mail": false,
+   "groups": [
+    "syslog",
+    "sshd",
+    "authentication_failed"
+   ],
+   "mitre": {
+    "id": [
+     "T1110.001",
+     "T1021.004"
+    ]
+   }
+  },
+  "agent": {
+   "id": "001",
+   "name": "web-prod-01",
+   "ip": "10.10.1.21"
+  },
+  "manager": {
+   "name": "wazuh-manager"
+  },
+  "id": "1768483043.100087",
+  "full_log": "Jan 15 13:17:23 web-prod-01 sshd[24652]: Failed password for deploy from 192.0.2.150 port 38923 ssh2",
+  "predecoder": {
+   "program_name": "sshd",
+   "timestamp": "Jan 15 13:17:23",
+   "hostname": "web-prod-01"
+  },
+  "decoder": {
+   "parent": "sshd",
+   "name": "sshd"
+  },
+  "data": {
+   "srcip": "192.0.2.150",
+   "srcport": "38923",
+   "dstuser": "deploy"
+  },
+  "location": "/var/log/auth.log"
+ },
+ {
+  "timestamp": "2026-01-15T13:17:41.000+0000",
+  "rule": {
+   "level": 5,
+   "description": "sshd: authentication failed.",
+   "id": "5716",
+   "firedtimes": 1,
+   "mail": false,
+   "groups": [
+    "syslog",
+    "sshd",
+    "authentication_failed"
+   ],
+   "mitre": {
+    "id": [
+     "T1110.001",
+     "T1021.004"
+    ]
+   }
+  },
+  "agent": {
+   "id": "001",
+   "name": "web-prod-01",
+   "ip": "10.10.1.21"
+  },
+  "manager": {
+   "name": "wazuh-manager"
+  },
+  "id": "1768483061.100088",
+  "full_log": "Jan 15 13:17:41 web-prod-01 sshd[2814]: Failed password for deploy from 192.0.2.150 port 54814 ssh2",
+  "predecoder": {
+   "program_name": "sshd",
+   "timestamp": "Jan 15 13:17:41",
+   "hostname": "web-prod-01"
+  },
+  "decoder": {
+   "parent": "sshd",
+   "name": "sshd"
+  },
+  "data": {
+   "srcip": "192.0.2.150",
+   "srcport": "54814",
+   "dstuser": "deploy"
+  },
+  "location": "/var/log/auth.log"
+ },
+ {
+  "timestamp": "2026-01-15T13:17:51.000+0000",
+  "rule": {
+   "level": 5,
+   "description": "sshd: authentication failed.",
+   "id": "5716",
+   "firedtimes": 1,
+   "mail": false,
+   "groups": [
+    "syslog",
+    "sshd",
+    "authentication_failed"
+   ],
+   "mitre": {
+    "id": [
+     "T1110.001",
+     "T1021.004"
+    ]
+   }
+  },
+  "agent": {
+   "id": "001",
+   "name": "web-prod-01",
+   "ip": "10.10.1.21"
+  },
+  "manager": {
+   "name": "wazuh-manager"
+  },
+  "id": "1768483071.100089",
+  "full_log": "Jan 15 13:17:51 web-prod-01 sshd[4879]: Failed password for deploy from 192.0.2.150 port 46026 ssh2",
+  "predecoder": {
+   "program_name": "sshd",
+   "timestamp": "Jan 15 13:17:51",
+   "hostname": "web-prod-01"
+  },
+  "decoder": {
+   "parent": "sshd",
+   "name": "sshd"
+  },
+  "data": {
+   "srcip": "192.0.2.150",
+   "srcport": "46026",
+   "dstuser": "deploy"
+  },
+  "location": "/var/log/auth.log"
+ },
+ {
+  "timestamp": "2026-01-15T13:18:04.000+0000",
+  "rule": {
+   "level": 5,
+   "description": "sshd: authentication failed.",
+   "id": "5716",
+   "firedtimes": 1,
+   "mail": false,
+   "groups": [
+    "syslog",
+    "sshd",
+    "authentication_failed"
+   ],
+   "mitre": {
+    "id": [
+     "T1110.001",
+     "T1021.004"
+    ]
+   }
+  },
+  "agent": {
+   "id": "001",
+   "name": "web-prod-01",
+   "ip": "10.10.1.21"
+  },
+  "manager": {
+   "name": "wazuh-manager"
+  },
+  "id": "1768483084.100090",
+  "full_log": "Jan 15 13:18:04 web-prod-01 sshd[63814]: Failed password for deploy from 192.0.2.150 port 56099 ssh2",
+  "predecoder": {
+   "program_name": "sshd",
+   "timestamp": "Jan 15 13:18:04",
+   "hostname": "web-prod-01"
+  },
+  "decoder": {
+   "parent": "sshd",
+   "name": "sshd"
+  },
+  "data": {
+   "srcip": "192.0.2.150",
+   "srcport": "56099",
+   "dstuser": "deploy"
+  },
+  "location": "/var/log/auth.log"
+ },
+ {
+  "timestamp": "2026-01-15T13:18:44.000+0000",
+  "rule": {
+   "level": 12,
+   "description": "Multiple authentication failures followed by a success.",
+   "id": "40112",
+   "firedtimes": 1,
+   "mail": true,
+   "groups": [
+    "syslog",
+    "attack",
+    "authentication_success"
+   ],
+   "mitre": {
+    "id": [
+     "T1078",
+     "T1110"
+    ]
+   }
+  },
+  "agent": {
+   "id": "001",
+   "name": "web-prod-01",
+   "ip": "10.10.1.21"
+  },
+  "manager": {
+   "name": "wazuh-manager"
+  },
+  "id": "1768483124.100091",
+  "full_log": "Jan 15 13:18:44 web-prod-01 sshd[35213]: Accepted password for deploy from 192.0.2.150 port 48241 ssh2",
+  "predecoder": {
+   "program_name": "sshd",
+   "timestamp": "Jan 15 13:18:44",
+   "hostname": "web-prod-01"
+  },
+  "decoder": {
+   "parent": "sshd",
+   "name": "sshd"
+  },
+  "data": {
+   "srcip": "192.0.2.150",
+   "srcport": "48241",
+   "dstuser": "deploy"
+  },
+  "location": "/var/log/auth.log"
+ },
+ {
+  "timestamp": "2026-01-15T13:20:44.000+0000",
+  "rule": {
+   "level": 3,
+   "description": "Successful sudo to ROOT executed.",
+   "id": "5402",
+   "groups": [
+    "syslog",
+    "sudo"
+   ],
+   "mitre": {
+    "id": [
+     "T1548.003"
+    ]
+   }
+  },
+  "agent": {
+   "id": "001",
+   "name": "web-prod-01",
+   "ip": "10.10.1.21"
+  },
+  "manager": {
+   "name": "wazuh-manager"
+  },
+  "id": "1768483244.199001",
+  "full_log": "Jan 15 13:20:44 web-prod-01 sudo:   deploy : TTY=pts/0 ; PWD=/home/deploy ; USER=root ; COMMAND=/bin/bash",
+  "predecoder": {
+   "program_name": "sudo",
+   "hostname": "web-prod-01"
+  },
+  "decoder": {
+   "name": "sudo"
+  },
+  "data": {
+   "srcuser": "deploy",
+   "dstuser": "root",
+   "tty": "pts/0",
+   "pwd": "/home/deploy",
+   "command": "/bin/bash"
+  },
+  "location": "/var/log/auth.log"
+ },
+ {
+  "timestamp": "2026-01-15T13:23:44.000+0000",
+  "rule": {
+   "level": 7,
+   "description": "Integrity checksum changed.",
+   "id": "550",
+   "groups": [
+    "ossec",
+    "syscheck",
+    "syscheck_entry_modified",
+    "syscheck_file"
+   ],
+   "mitre": {
+    "id": [
+     "T1565.001"
+    ]
+   }
+  },
+  "agent": {
+   "id": "001",
+   "name": "web-prod-01",
+   "ip": "10.10.1.21"
+  },
+  "manager": {
+   "name": "wazuh-manager"
+  },
+  "id": "1768483424.199002",
+  "full_log": "File '/home/deploy/.ssh/authorized_keys' modified\nMode: scheduled\nOld md5sum was: 'd41d8cd98f00b204e9800998ecf8427e'\nNew md5sum is : '5f4dcc3b5aa765d61d8327deb882cf99'",
+  "syscheck": {
+   "path": "/home/deploy/.ssh/authorized_keys",
+   "event": "modified"
+  },
+  "location": "syscheck"
+ }
+]
