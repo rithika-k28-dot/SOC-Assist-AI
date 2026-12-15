@@ -7,7 +7,7 @@ Wazuh / log upload / demo data
         │
         ▼
 Alert Ingestion → Authentication Analysis → IOC Extraction → Threat Intel Enrichment → MITRE Mapping
-   → RAG Retrieval → Context Correlation → LLM Analysis → Risk Scoring → Report Generation → Analyst Review
+   → RAG Retrieval → Context Correlation → LLM Analysis → Risk Scoring → Report Generation → Analyst Review.
         │                                                                              │
         ▼                                                                              ▼
  PostgreSQL (cases, alerts, auth events, reports, audit)              React SOC console (dashboard, workspace,
